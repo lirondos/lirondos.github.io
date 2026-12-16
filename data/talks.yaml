@@ -1,0 +1,316 @@
+# Invited talks, interviews and media appearances. Entries with "home: true" are also shown on the home page.
+#   title / event: shown on the English site; title_es / event_es (optional) on the Spanish one.
+#   links: label is one of video, audio, slides, article, text, link
+- id: invited-2026-11
+  date: '2026-11-01'
+  title: "Un observatorio del anglicismo en la prensa española"
+  event: "IULA, Universitat Pompeu Fabra"
+- id: invited-2026-05
+  date: '2026-05-01'
+  title: "¿Qué nos enseñan los modelos de lenguaje sobre el lenguaje humano?"
+  event: "Universidad Autónoma de Madrid"
+- id: invited-2025-06
+  date: '2025-06-01'
+  title: "Impacto de la Inteligencia Artificial en estudios lingüísticos"
+  event: "Congreso Internacional de Lingüística General"
+- id: serendipias
+  date: '2025-04-14'
+  home: true
+  title: "Radio interview at Serendipias"
+  title_es: "Entrevista en Serendipias"
+  event: "Cadena SER"
+  location: "Madrid"
+  links:
+  - label: audio
+    url: "https://cadenaser.com/nacional/2025/04/24/balbuceos-con-estilo-ciencia-y-lenguaje-en-un-nuevo-episodio-de-serendipias-cadena-ser/"
+- id: invited-2025-04
+  date: '2025-04-01'
+  title: "Las tecnologías del lenguaje: retos y oportunidades"
+  event: "Universidad de Granada"
+  links:
+  - label: video
+    url: "http://www.youtube.com/watch?v=GZN0GkwODwo"
+- id: invited-2025-03
+  date: '2025-03-01'
+  title: "¿Qué nos enseñan los modelos de lenguaje sobre el lenguaje humano?"
+  event: "Universidad Internacional de Valencia"
+- id: real_academia_ciencia
+  date: '2025-02-24'
+  home: true
+  title: "Lenguaje: entre computación y cognición"
+  event: "Real Academia de Ciencias"
+  location: "Madrid"
+  links:
+  - label: video
+    url: "https://www.youtube.com/watch?v=3T192zyOPiM"
+- id: invited-2024-07
+  date: '2024-07-01'
+  title: "El futuro de la historia de la lengua española"
+  event: "Congreso Internacional de Historia de la Lengua Española"
+- id: fondosue
+  date: '2024-05-16'
+  home: true
+  title: "Digitalización e inteligencia artificial"
+  event: "elDiario.es conference"
+  event_es: "Jornada de elDiario.es"
+  location: "Madrid"
+  links:
+  - label: video
+    url: "https://www.youtube.com/watch?v=OVXelr2a0kU&ab_channel=Elena%C3%81lvarezMellado"
+- id: elex2023
+  date: '2023-06-27'
+  home: true
+  title: "Adam Kilgarriff Lecture"
+  title_es: "Adam Kilgarriff Lecture"
+  event: "Electronic Lexicography in the 21st Century"
+  location: "Brno"
+  links:
+  - label: video
+    url: "https://www.youtube.com/watch?v=lnRz79b6Ozs&ab_channel=eLexconference"
+- id: asetrad
+  date: '2023-05-13'
+  title: "Honorary member of Asetrad: acceptance speech"
+  title_es: "Socia de honor de Asetrad: discurso de aceptación"
+  event: "Congreso de Asetrad"
+  location: "Las Palmas de Gran Canaria"
+  links:
+  - label: text
+    url: "https://lalinternadeltraductor.org/n26/discurso-socia-honor.html"
+  - label: video
+    url: "https://www.youtube.com/watch?v=eEFRNctn0dc&ab_channel=Elena%C3%81lvarezMellado"
+- id: untemaaldia_solo
+  date: '2023-03-07'
+  title: "Un tema al día: ¿Solo o sólo?"
+  event: "elDiario.es podcast"
+  event_es: "Pódcast de elDiario.es"
+  location: "Online"
+  links:
+  - label: video
+    url: "https://www.youtube.com/watch?v=ivNvugbaGgA&ab_channel=elDiarioes"
+- id: noosfera
+  date: '2023-01-23'
+  title: "Radio interview at Noosfera"
+  title_es: "Entrevista en Noosfera"
+  event: "Noosfera, La Razón"
+  location: "Madrid"
+  links:
+  - label: audio
+    url: "https://www.larazon.es/podcast/noosfera-podcast-ciencia-razon-ordenadores-tienen-pajolera-idea-lenguaje-humano_20230428644bbcfc2a35640001e8d820.html"
+- id: invited-2022-11
+  date: '2022-11-01'
+  title: "Observatorio Lázaro"
+  event: "Universitat de Barcelona"
+- id: invited-2022-03
+  date: '2022-03-01'
+  title: "Cómo mirar el lenguaje a través de la tecnología"
+  event: "Universidade da Coruña"
+- id: invited-2022-01
+  date: '2022-01-01'
+  title: "Cómo enseñé a una inteligencia artificial qué es un anglicismo"
+  event: "Universitat Autònoma de Barcelona"
+- id: invited-2021-11
+  date: '2021-11-01'
+  title: "Lázaro: observatorio del anglicismo en la prensa española"
+  event: "Universitat de Barcelona"
+- id: invited-2021-11b
+  date: '2021-11-01'
+  title: "Automatic detection of lexical borrowings in Spanish"
+  event: "Cardiff University"
+- id: trabalengua2021
+  date: '2021-10-23'
+  title: "Cosas que aprendí mirando 200.000 anglicismos"
+  event: "Trabalengua 2021"
+  location: "Logroño"
+  links:
+  - label: slides
+    url: "/files/trabalengua2021.pdf"
+  - label: video
+    url: "https://www.youtube.com/watch?t=4005&v=TRmkkb7r4b4&feature=youtu.be&ab_channel=Fundaci%C3%B3nSanMill%C3%A1ndelaCogolla-Cilengua"
+- id: invited-2021-10
+  date: '2021-10-01'
+  title: "From counts to predictions: analyzing linguistic data"
+  event: "Universidad de Santiago de Compostela"
+- id: unidiomasinfronteras
+  date: '2021-09-23'
+  title: "Radio interview at Un idioma sin fronteras"
+  title_es: "Entrevista en Un idioma sin fronteras"
+  event: "Radio Nacional de España"
+  location: "Madrid"
+  links:
+  - label: audio
+    url: "https://www.rtve.es/play/audios/un-idioma-sin-fronteras/idioma-sin-fronteras-observatorio-lazaro-elena-alvarez-mellado-27-11-21/6228080/"
+- id: lengwitch
+  date: '2021-06-13'
+  title: "Divulgación lingüística en la red"
+  event: "Conversation on Twitch with Lengwitch"
+  event_es: "Conversación en Twitch con Lengwitch"
+  location: "Online"
+  links:
+  - label: video
+    url: "https://www.youtube.com/watch?v=u1vDmbjUDeE"
+- id: invited-2021-02
+  date: '2021-02-01'
+  title: "Detectando anglicismos en la prensa española"
+  event: "NLP&IR seminar, UNED"
+  event_es: "Seminario del grupo NLP&IR, UNED"
+- id: cope
+  date: '2020-11-02'
+  title: "Radio interview at La Tarde"
+  title_es: "Entrevista en La Tarde"
+  event: "COPE"
+  location: "Online"
+  links:
+  - label: audio
+    url: "https://www.cope.es/programas/la-tarde/audios/tarde-02-11-2020-1500-1600-horas-20201102_1260921"
+- id: invited-2020-11
+  date: '2020-11-01'
+  title: "Lingüística computacional en español"
+  event: "Universität Zürich"
+- id: jelo
+  date: '2020-10-21'
+  title: "Radio interview at Julia en la Onda"
+  title_es: "Entrevista en Julia en la Onda"
+  event: "Onda Cero"
+  location: "Online"
+  links:
+  - label: audio
+    url: "https://www.ondacero.es/programas/julia-en-la-onda/audios-podcast/mesa-redaccion/mesa-de-redaccion_202010215f90633451dc23000125b494.html"
+- id: grijelmo
+  date: '2020-10-20'
+  title: "20 anglicismos nuevos cada día"
+  event: "Article by Álex Grijelmo about Observatorio Lázaro, El País"
+  event_es: "Artículo de Álex Grijelmo sobre el Observatorio Lázaro, El País"
+  location: "Online"
+  links:
+  - label: article
+    url: "https://elpais.com/cultura/2020-10-20/20-anglicismos-nuevos-cada-dia.html"
+- id: conlalenguafuera
+  date: '2020-09-10'
+  title: "Podcast interview at Con la lengua fuera"
+  title_es: "Entrevista en el pódcast Con la lengua fuera"
+  event: "Con la lengua fuera"
+  location: "Online"
+  links:
+  - label: audio
+    url: "https://open.spotify.com/episode/7KCINZBKzwcHya5rbVsCdZ?si=c8hc-fKuR9mFHxgZW9HeHw&nd=1"
+- id: franco
+  date: '2019-12-24'
+  title: "Así han evolucionado los discursos de Navidad"
+  event: "Visualization of Spanish political speeches featured in elDiario.es"
+  event_es: "Visualización de discursos políticos publicada en elDiario.es"
+  location: "Online"
+  links:
+  - label: article
+    url: "https://www.eldiario.es/sociedad/comunismo-union-europea-evolucionado-navidad_1_1173680.html"
+- id: invited-2018-06
+  date: '2018-06-01'
+  title: "Nacimiento, vida y muerte de una metáfora"
+  event: "NLP&IR group, UNED"
+  event_es: "Grupo NLP&IR, UNED"
+- id: invited-2018-06b
+  date: '2018-06-01'
+  title: "Aplicaciones del PLN en humanidades"
+  event: "Digital Humanities Summer School, UNED"
+  event_es: "Escuela de verano de Humanidades Digitales, UNED"
+- id: invited-2018-03
+  date: '2018-03-01'
+  title: "Radiografía lingüística de la prensa"
+  event: "Universidad de Alicante"
+- id: valladolid
+  date: '2018-01-26'
+  title: "Miguel Delibes National Journalism Award: acceptance speech"
+  title_es: "Premio Nacional de Periodismo Miguel Delibes: discurso de aceptación"
+  event: "Asociación de la Prensa de Valladolid"
+  location: "Valladolid"
+  links:
+  - label: video
+    url: "https://www.youtube.com/watch?v=Kary75ryicg"
+- id: uned
+  date: '2018-01-23'
+  title: "Interview for UNED"
+  title_es: "Entrevista para la UNED"
+  event: "UNED"
+  location: "Madrid"
+  links:
+  - label: link
+    url: "https://portal.uned.es/portal/page?_pageid=93,60741972&_dad=portal&_schema=PORTAL"
+- id: apv
+  date: '2017-12-18'
+  title: "Interview for the Asociación de la Prensa de Valladolid"
+  title_es: "Entrevista para la Asociación de la Prensa de Valladolid"
+  event: "Miguel Delibes National Journalism Award"
+  event_es: "Premio Nacional de Periodismo Miguel Delibes"
+  location: "Madrid"
+  links:
+  - label: video
+    url: "https://www.youtube.com/watch?v=2PZzelu_VUk&ab_channel=Asociaci%C3%B3ndelaPrensadeValladolid%28APV%29"
+- id: invited-2017-03
+  date: '2017-03-01'
+  title: "La lematización de textos"
+  event: "Universidad de Extremadura"
+- id: invited-2016-11
+  date: '2016-11-01'
+  title: "Lingu ¿qué? Compu ¿cómo?"
+  event: "Universidad de Alicante"
+- id: yorokobu
+  date: '2016-09-05'
+  title: "Interview for Yorokobu magazine"
+  title_es: "Entrevista para la revista Yorokobu"
+  event: "Yorokobu"
+  location: "Online"
+  links: []
+- id: aracne
+  date: '2016-01-24'
+  title: "Proyecto Aracne"
+  event: "Fundéu BBVA"
+  location: "Madrid"
+  links:
+  - label: video
+    url: "https://www.youtube.com/watch?v=Be_o-y10bj8"
+- id: desayuno
+  date: '2015-10-18'
+  title: "Desayuno con Molino de Ideas"
+  event: "3CICTE Congreso Internacional de Correctores de Textos"
+  location: "Madrid"
+  links:
+  - label: video
+    url: "https://vimeo.com/133725952"
+- id: apidays
+  date: '2015-06-04'
+  title: "Introducing the Natural Language Processing track"
+  title_es: "Presentación del track de procesamiento del lenguaje natural"
+  event: "APIdays Mediterranea 2015"
+  location: "Barcelona"
+  links:
+  - label: video
+    url: "https://www.youtube.com/watch?v=yng3ug9OcTY&index=2"
+- id: invited-2015-03
+  date: '2015-03-01'
+  title: "Vivir (de) la lengua"
+  event: "Universitat Rovira i Virgili"
+- id: papis
+  date: '2014-11-18'
+  title: "Overcoming challenges in understanding text automatically"
+  title_es: "Retos de la comprensión automática de textos"
+  event: "PAPIs 2014, Predictive APIs Conference"
+  location: "Barcelona"
+  links:
+  - label: video
+    url: "https://www.youtube.com/watch?v=wsnsMhCt8lo"
+- id: invited-2014-03
+  date: '2014-03-01'
+  title: "Cacharreando con la lengua. Recursos informáticos para filología"
+  event: "Universidad de Zaragoza"
+- id: zaragoza
+  date: '2013-12-18'
+  title: "Todo lo que un filólogo no sabe que sabe hacer"
+  event: "Seminar at the Department of Linguistics, Universidad de Zaragoza"
+  event_es: "Seminario en el Departamento de Lingüística, Universidad de Zaragoza"
+  location: "Zaragoza"
+  links:
+  - label: video
+    url: "https://www.youtube.com/watch?v=v994qTtZvrk"
+- id: invited-2012-12
+  date: '2012-12-01'
+  title: "Nuevas tecnologías aplicadas a la enseñanza de español"
+  event: "Universidad de Alcalá"

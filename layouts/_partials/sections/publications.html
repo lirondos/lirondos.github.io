@@ -1,0 +1,11 @@
+{{- $pubs := sort hugo.Data.publications "date" "desc" -}}
+{{- $years := slice -}}
+{{- range $pubs }}{{ $y := substr .date 0 4 }}{{ if not (in $years $y) }}{{ $years = $years | append $y }}{{ end }}{{ end -}}
+{{- range $years }}
+{{- $y := . }}
+<h2 class="year">{{ $y }}</h2>
+<ul class="list pubs">
+  {{- range $pubs }}{{ if eq (substr .date 0 4) $y }}{{ partial "pub.html" (dict "p" . "full" true "byYear" true) }}{{ end }}{{ end }}
+</ul>
+{{- end }}
+<p class="more" style="margin-top:36px"><a href="https://scholar.google.com/citations?user=40bjL_QAAAAJ">{{ T "google_scholar" }} →</a></p>

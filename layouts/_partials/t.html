@@ -1,0 +1,5 @@
+{{- /* Localised field: (partial "t.html" (dict "d" $item "k" "title")) returns title_es on the Spanish site when it exists, else title. */ -}}
+{{- $v := "" -}}
+{{- if ne site.Language.Lang "en" }}{{ $v = index .d (printf "%s_%s" .k site.Language.Lang) }}{{ end -}}
+{{- if not $v }}{{ $v = index .d .k }}{{ end -}}
+{{- return $v -}}

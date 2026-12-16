@@ -1,0 +1,13 @@
+<aside class="profile">
+  <img class="portrait" src="{{ "img/portrait.png" | relURL }}" alt="{{ site.Params.name }}" width="152" height="152">
+  <div>
+    <h1>{{ site.Params.name }}</h1>
+    <p class="ipa" lang="es-fonipa">{{ site.Params.ipa }}</p>
+    <p class="position">{{ delimit site.Params.position "<br>" | safeHTML }}</p>
+    <div class="icons">
+      {{- range site.Params.social }}{{ if .url }}
+      <a class="ic" href="{{ .url }}" aria-label="{{ .label }}" title="{{ if eq .icon "email" }}{{ site.Params.email }}{{ else }}{{ .label }}{{ end }}"{{ if not (hasPrefix .url "mailto:") }} rel="me noopener"{{ end }}>{{ partial "icon.html" .icon }}</a>
+      {{- end }}{{ end }}
+    </div>
+  </div>
+</aside>

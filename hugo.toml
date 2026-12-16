@@ -1,0 +1,60 @@
+baseURL = "https://lirondos.github.io/"
+title = "Elena Álvarez Mellado"
+defaultContentLanguage = "en"
+defaultContentLanguageInSubdir = false
+disableKinds = ["taxonomy", "term", "rss"]
+enableRobotsTXT = true
+
+[params]
+  name = "Elena Álvarez Mellado"
+  ipa = "/eˈle.na ˈal.ba.ɾeθ meˈʝa.do/"
+  email = "elena.alvarezm@uam.es"
+  # Accent colour (Parker blue-black). Links, icons and highlights use it.
+  accent = "#1E3A5F"
+
+  # Profile icons, in this order. Leave a url empty ("") to hide that icon.
+  [[params.social]]
+    icon = "email"
+    label = "Email"
+    url = "mailto:elena.alvarezm@uam.es"
+  [[params.social]]
+    icon = "scholar"
+    label = "Google Scholar"
+    url = "https://scholar.google.com/citations?user=40bjL_QAAAAJ"
+  [[params.social]]
+    icon = "github"
+    label = "GitHub"
+    url = "https://github.com/lirondos"
+  [[params.social]]
+    icon = "linkedin"
+    label = "LinkedIn"
+    url = "https://www.linkedin.com/in/elenaalvarezmellado/"
+  [[params.social]]
+    icon = "twitter"
+    label = "Twitter / X (@lirondos)"
+    url = "https://twitter.com/lirondos"
+  [[params.social]]
+    icon = "bluesky"
+    label = "Bluesky"
+    url = ""
+
+[languages]
+  [languages.en]
+    label = "EN"
+    locale = "en"
+    weight = 1
+    [languages.en.params]
+      description = "Assistant Professor of computational linguistics at Universidad Autónoma de Madrid. Research on language contact, lexical borrowing and anglicisms in Spanish."
+      position = ["Assistant Professor", "Department of Linguistics", "Universidad Autónoma de Madrid"]
+      cv = "/files/cv.pdf"
+  [languages.es]
+    label = "ES"
+    locale = "es"
+    weight = 2
+    [languages.es.params]
+      description = "Profesora ayudante doctora de lingüística computacional en la Universidad Autónoma de Madrid. Investigación sobre contacto de lenguas, préstamos léxicos y anglicismos en español."
+      position = ["Profesora ayudante doctora", "Departamento de Lingüística General", "Universidad Autónoma de Madrid"]
+      cv = "/es/files/cv.pdf"
+
+[markup.goldmark.renderer]
+  unsafe = false

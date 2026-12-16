@@ -1,0 +1,37 @@
+{{- $home := site.Home.RelPermalink -}}
+{{- $nav := slice
+  (dict "id" "bio" "key" "nav_bio")
+  (dict "id" "pubs" "key" "nav_publications")
+  (dict "id" "projects" "key" "nav_projects")
+  (dict "id" "teaching" "key" "nav_teaching")
+  (dict "id" "writing" "key" "nav_writing")
+  (dict "id" "talks" "key" "nav_talks")
+  (dict "id" "experience" "key" "nav_experience")
+  (dict "id" "awards" "key" "nav_awards") -}}
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="{{ $home }}">{{ site.Params.name }}</a>
+    <div class="header-right">
+      <nav class="main-nav" aria-label="Main">
+        {{- range $nav }}
+        <a href="{{ if not $.IsHome }}{{ $home }}{{ end }}#{{ .id }}" data-section="{{ .id }}">{{ T .key }}</a>
+        {{- end }}
+        <a href="{{ site.Params.cv }}" title="{{ T "cv_title" }}">{{ T "nav_cv" }}</a>
+      </nav>
+      <div class="controls">
+        <nav class="lang" aria-label="{{ T "language_switch" }}">
+          {{- range hugo.Sites }}
+            {{- $lang := .Language.Lang }}
+            {{- $target := .Home.RelPermalink }}
+            {{- range $.AllTranslations }}{{ if eq .Language.Lang $lang }}{{ $target = .RelPermalink }}{{ end }}{{ end }}
+          <a href="{{ $target }}" lang="{{ .Language.Locale }}" hreflang="{{ .Language.Locale }}"{{ if eq $lang site.Language.Lang }} class="current" aria-current="true"{{ end }}>{{ .Language.Label }}</a>
+          {{- end }}
+        </nav>
+        <button type="button" class="theme-toggle" data-label-dark="{{ T "switch_dark" }}" data-label-light="{{ T "switch_light" }}" aria-label="{{ T "switch_dark" }}" title="{{ T "switch_dark" }}">
+          <svg class="moon" aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9z"/></svg>
+          <svg class="sun" aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
+        </button>
+      </div>
+    </div>
+  </div>
+</header>

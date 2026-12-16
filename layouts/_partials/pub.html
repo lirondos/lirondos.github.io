@@ -1,0 +1,23 @@
+{{- $p := .p -}}
+<li class="row" id="{{ $p.id }}">
+  {{- $short := partial "t.html" (dict "d" $p "k" "short") }}
+  <span class="m">{{ if .byYear }}{{ $short | replaceRE ` ?(19|20)\d\d$` "" | default "·" }}{{ else }}{{ $short }}{{ end }}</span>
+  <div class="body">
+    <div class="pub-title">{{ partial "t.html" (dict "d" $p "k" "title") }}</div>
+    <div class="authors">
+      {{- if and $p.authors_short (not .full) }}{{ $p.authors_short }}{{ else }}{{ delimit $p.authors ", " }}{{ end -}}
+      {{- with $p.note }}. {{ . }}{{ end }}
+      {{- if and .full $p.venue }} · <span class="venue">{{ partial "t.html" (dict "d" $p "k" "venue") }}</span>{{ end -}}
+    </div>
+    <div class="links">
+      {{- range $p.links }}<a href="{{ .url }}">{{ T (printf "link_%s" .label) }}</a>{{ end -}}
+      {{- with $p.bibtex }}<button type="button" class="bib-toggle" aria-expanded="false" aria-controls="bib-{{ $p.id }}{{ if not $.full }}-h{{ end }}">BibTeX</button>{{ end -}}
+    </div>
+    {{- with $p.bibtex }}
+    <div class="bib" id="bib-{{ $p.id }}{{ if not $.full }}-h{{ end }}" hidden><pre>{{ . }}</pre><button type="button" class="bib-copy" data-copied="{{ T "copied" }}">{{ T "copy" }}</button></div>
+    {{- end }}
+    {{- if and .full $p.abstract }}
+    <details class="abstract"><summary>{{ T "abstract" }}</summary><p>{{ $p.abstract }}</p></details>
+    {{- end }}
+  </div>
+</li>

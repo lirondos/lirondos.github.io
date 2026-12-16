@@ -1,0 +1,8 @@
+{{ define "main" }}
+<main id="main" class="page">
+  <a class="back" href="{{ site.Home.RelPermalink }}">{{ T "back_home" }}</a>
+  <h1 class="s">{{ .Title }}</h1>
+  {{ partial (printf "sections/%s.html" .Section) . }}
+  {{ partial "footer.html" . }}
+</main>
+{{ end }}

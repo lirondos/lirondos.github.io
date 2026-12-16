@@ -1,0 +1,69 @@
+# Projects, in the order they are shown.
+#   home: true     -> also shown on the home page
+#   current: true  -> shown first, full width and highlighted
+#   url            -> optional; without it the card is not a link
+- id: adonis
+  name: "ADoNiS: Automatic Detection of Neologisms in Spanish"
+  url: "https://www.fundacionareces.es/fundacionareces/es/convocatorias/iii-concurso-nacional-para-la-adjudicacion-de-ayudas-a-la-investigacion-en-humanidades.html"
+  home: true
+  current: true
+  desc: "A research project on the automatic detection of new words in Spanish, which I lead as principal investigator. Funded by Fundación Ramón Areces."
+  desc_es: "Proyecto de investigación sobre la detección automática de palabras nuevas en español, del que soy investigadora principal. Financiado por la Fundación Ramón Areces."
+- id: observatoriolazaro
+  name: "Observatorio Lázaro"
+  url: "https://observatoriolazaro.es/"
+  home: true
+  desc: "An observatory of anglicism usage in the Spanish press. 2 million anglicisms automatically retrieved since 2020."
+  desc_es: "Observatorio del anglicismo en la prensa española. 2 millones de anglicismos detectados desde 2020 mediante inteligencia artificial."
+- id: adobo
+  name: "ADoBo"
+  url: "https://adobo-task.github.io/"
+  home: true
+  desc: "A shared task on automatic detection of borrowings at IberLEF 2025 and 2021. Organized with Luis Espinosa Anke, Julio Gonzalo, Constantine Lignos and Jordi Porta."
+  desc_es: "Tarea compartida sobre detección automática de anglicismos en IberLEF 2025 y 2021. Organizada con Luis Espinosa Anke, Julio Gonzalo, Constantine Lignos y Jordi Porta."
+- id: huggingface
+  name: "Hugging Face models \U0001F917"
+  name_es: "Modelos en Hugging Face \U0001F917"
+  url: "https://huggingface.co/lirondos"
+  home: true
+  desc: "Four models trained for the automatic identification of anglicisms in Spanish. Over 63,000 downloads."
+  desc_es: "Cuatro modelos entrenados para la identificación automática de anglicismos en español. Más de 63 000 descargas."
+- id: coalas
+  name: "COALAS \U0001F428"
+  url: "https://github.com/lirondos/coalas"
+  home: true
+  desc: "COrpus of AngLicisms in the SpAnish PresS. With Constantine Lignos."
+  desc_es: "COrpus of AngLicisms in the SpAnish PresS (corpus de anglicismos en la prensa española). Con Constantine Lignos."
+- id: cascabel
+  name: "cascabel"
+  url: "https://github.com/lirondos/cascabel"
+  home: true
+  desc: "A Python library for fine-grained error analysis of NER and other sequence-labeling models."
+  desc_es: "Una librería en Python para el análisis detallado de errores en modelos de NER y otras tareas de etiquetado de secuencias."
+- id: pylazaro
+  name: "pylazaro"
+  url: "https://pylazaro.readthedocs.io/en/latest/"
+  home: true
+  desc: "A Python library that automatically detects lexical borrowings (or loanwords) in Spanish."
+  desc_es: "Una librería en Python que detecta automáticamente préstamos léxicos en castellano."
+- id: lazarobot
+  name: "@LazaroBot"
+  url: "https://twitter.com/lazarobot"
+  desc: "A Twitter bot that tweets new anglicisms found in the Spanish press."
+  desc_es: "Bot de Twitter que tuitea nuevos anglicismos encontrados en la prensa española."
+- id: orgulloysatisfa
+  name: "Corpus of political speeches"
+  name_es: "Discursos de Navidad"
+  url: "https://lirondos.github.io/discursos-de-navidad/"
+  desc: "Analysis and visualizations in Python of a corpus of Spanish political speeches from 1937 to 2019."
+  desc_es: "Análisis y visualizaciones de los discursos del jefe del estado desde 1937 hasta 2019."
+- id: aracne
+  name: "Aracne"
+  url: "http://www.fundeu.es/aracne"
+  desc: "A corpus linguistics project supported by Fundéu on the evolution of the Spanish language in the media during the 20th century. With Leticia Martín-Fuertes and Molino de Ideas."
+  desc_es: "Proyecto de lingüística de corpus promovido por la Fundéu sobre la evolución del lenguaje de la prensa durante el siglo XX. Con Leticia Martín-Fuertes y Molino de Ideas."
+- id: azrael
+  name: "AZRAEL"
+  url: "https://github.com/lirondos/azrael"
+  desc: "A rule-based automatic language detector based on the syllable structure of words. Supported languages: Spanish, French, Italian, Portuguese, Catalan, Latin and Basque."
+  desc_es: "Detector de idioma basado en la estructura silábica de las palabras. Idiomas soportados: español, francés, italiano, portugués, catalán, latín y vasco."

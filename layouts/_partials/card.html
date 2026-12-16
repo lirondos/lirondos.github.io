@@ -1,0 +1,4 @@
+{{- $inner := partial "card-inner.html" . -}}
+{{- $class := cond (eq .current true) "card card-current" "card" -}}
+{{- if .url }}<a class="{{ $class }}" href="{{ .url }}" id="{{ .id }}">{{ $inner }}</a>
+{{- else }}<div class="{{ $class }}" id="{{ .id }}">{{ $inner }}</div>{{ end }}

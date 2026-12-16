@@ -1,0 +1,836 @@
+# Publications, newest first (the site sorts them by date anyway).
+# To add a paper, copy one entry and change it.
+#   short:    the label shown in the left column (venue + year)
+#   featured: true  -> also shown under "Selected publications" on the home page
+#   authors_short: optional shorter author list for the home page (for papers with many authors)
+#   links:    label is one of pdf, code, data, slides, poster, video, link
+#   bibtex:   the BibTeX entry shown by the "BibTeX" button (copy-pasteable)
+#   Optional: title_es / venue_es if a Spanish version should be shown on /es/.
+- id: eacl2027
+  title: "Automatic Identification of Lexical Borrowings in NLP. A Survey"
+  authors:
+  - "Elena Álvarez-Mellado"
+  short: "EACL 2027"
+  date: '2027-03-09'
+  type: conference
+  featured: true
+  links:
+  - label: pdf
+    url: "/files/eacl2027.pdf"
+  abstract: "Lexical borrowings (also known as “loanwords”) are words from one language that are introduced in another language. Lexical borrowings are a prolific source of new words and meanings and a manifestation of contact between languages. The automatic identification of lexical borrowings is a crucial task when assisting linguistic experts in fields such as lexicography, corpus linguistics or historical linguistics, and it has also been shown to be useful as pre-processing step for other NLP downstream tasks. In this paper we provide the first comprehensive survey on existing NLP approaches to the automatic identification of lexical borrowings. We present a taxonomy of borrowing identification systems that classifies them based on how the task is framed, which languages are considered, end-use application and techniques applied (rule-based, traditional machine learning, deep learning models, LLM-based solutions). Particular emphasis is put on the techniques, as opposed to the results themselves. Our analysis reveals that lexical borrowing identification, although niche, has experienced a growing interest in the last years and illuminates gaps in the literature, such as the lack of standardized benchmarks and annotation guidelines, and the neglect of non-standard language."
+  bibtex: |
+    @inproceedings{alvarez-mellado-2027-automatic,
+        title = "Automatic Identification of Lexical Borrowings in {NLP}. A Survey",
+        author = "{\'A}lvarez-Mellado, Elena",
+        booktitle = "Proceedings of the European Chapter of the Association for Computational Linguistics (EACL 2027)",
+        year = "2027",
+        month = mar,
+        url = "https://lirondos.github.io/files/eacl2027.pdf"
+    }
+- id: seplnppd2026
+  title: "Evaluating LLMs or Evaluating “to” LLMs? LLMs and Differential Object Marking in Spanish"
+  authors:
+  - "Marina Mayor-Rocher"
+  - "Gonzalo Martínez"
+  - "Elena Álvarez-Mellado"
+  - "Nina Melero"
+  - "Pedro Reviriego"
+  venue: "Proceedings of the SEPLN 2026 Posters, Projects and System Demonstrations Session (SEPLN-PPD 2026), p. 60-68"
+  short: "SEPLN 2026"
+  date: '2026-09-22'
+  type: conference
+  links:
+  - label: pdf
+    url: "https://ceur-ws.org/Vol-4301/Poster6.pdf"
+  abstract: "This paper analyzes the linguistic competence of Large Language Models (LLMs) regarding Differential Object Marking (DOM) in Spanish. Through the creation of two specific multiple-choice datasets, the performance of 17 state-of-the-art models is evaluated in both obligatory and optional DOM contexts. Results from the first experiment indicate that most models successfully handle obligatory structures, achieving near-perfect precision. However, in optional contexts, significant variability is observed: models show uneven sensitivity to semantic factors such as animacy, definiteness, and agentivity. Furthermore, a tendency is identified in smaller-scale models toward a simplified or excessive use of the prepositional marker. This work underscores the need for fine-grained linguistic analysis to understand how artificial intelligence reproduces complex and gradient phenomena of the Spanish language."
+  bibtex: |
+    @inproceedings{mayor-rocher-etal-2026-evaluating,
+        title = "Evaluating {LLM}s or Evaluating ``to'' {LLM}s? {LLM}s and Differential Object Marking in {S}panish",
+        author = "Mayor-Rocher, Marina and Mart{\'i}nez, Gonzalo and {\'A}lvarez-Mellado, Elena and Melero, Nina and Reviriego, Pedro",
+        booktitle = "Proceedings of the SEPLN 2026 Posters, Projects and System Demonstrations Session (SEPLN-PPD 2026)",
+        series = "CEUR Workshop Proceedings",
+        volume = "4301",
+        pages = "60--68",
+        year = "2026",
+        address = "Le{\'o}n, Spain",
+        url = "https://ceur-ws.org/Vol-4301/Poster6.pdf",
+        doi = "10.83095/ceurws_04301_006"
+    }
+- id: lrec2026
+  title: "Towards a Diagnostic and Predictive Evaluation Methodology for Sequence Labeling Tasks"
+  authors:
+  - "Elena Álvarez Mellado"
+  - "Julio Gonzalo"
+  venue: "Proceedings of the Fifteenth Language Resources and Evaluation Conference (LREC 2026)"
+  short: "LREC 2026"
+  date: '2026-05-14'
+  type: conference
+  featured: true
+  links:
+  - label: pdf
+    url: "https://aclanthology.org/2026.lrec-1.472/"
+  bibtex: |
+    @inproceedings{alvarez-mellado-gonzalo-2026-towards,
+        title = "Towards a Diagnostic and Predictive Evaluation Methodology for Sequence Labeling Tasks",
+        author = "Alvarez-Mellado, Elena  and
+          Gonzalo, Julio",
+        editor = "Piperidis, Stelios  and
+          Bel, N{\'u}ria  and
+          van den Heuvel, Henk  and
+          Ide, Nancy  and
+          Krek, Simon  and
+          Toral, Antonio",
+        booktitle = "Proceedings of the Fifteenth Language Resources and Evaluation Conference",
+        month = may,
+        year = "2026",
+        address = "Palma de Mallorca, Spain",
+        publisher = "ELRA Language Resource Association",
+        url = "https://aclanthology.org/2026.lrec-1.472/",
+        doi = "10.63317/3f4yxedpym6a",
+        pages = "5938--5959"
+    }
+- id: sepln2026
+  title: "La detección de préstamos léxicos como un problema de etiquetado de secuencias: datos, modelos y métodos de evaluación para la recuperación de anglicismos en castellano"
+  authors:
+  - "Elena Álvarez-Mellado"
+  venue: "Procesamiento del lenguaje natural (SEPLN 2026): Vol. 76, p. 315-318"
+  short: "SEPLN 2026"
+  date: '2026-03-25'
+  type: conference
+  links:
+  - label: pdf
+    url: "http://journal.sepln.org/sepln/ojs/ojs/index.php/pln/article/view/6849"
+  bibtex: |
+    @article{alvarez-mellado-2026-deteccion,
+        title = "La detecci{\'o}n de pr{\'e}stamos l{\'e}xicos como un problema de etiquetado de secuencias: datos, modelos y m{\'e}todos de evaluaci{\'o}n para la recuperaci{\'o}n de anglicismos en castellano",
+        author = "{\'A}lvarez-Mellado, Elena",
+        journal = "Procesamiento del Lenguaje Natural",
+        volume = "76",
+        pages = "315--318",
+        year = "2026",
+        url = "http://journal.sepln.org/sepln/ojs/ojs/index.php/pln/article/view/6849"
+    }
+- id: iberlef2025
+  title: "Overview of ADoBo at IberLEF 2025: Automatic Detection of Anglicisms in Spanish"
+  authors:
+  - "Elena Álvarez Mellado"
+  - "Jordi Porta Zamorano"
+  - "Constantine Lignos"
+  - "Julio Gonzalo"
+  venue: "Procesamiento del Lenguaje Natural: Vol. 75"
+  short: "SEPLN 2025"
+  date: '2025-07-31'
+  type: conference
+  featured: true
+  links:
+  - label: pdf
+    url: "http://journal.sepln.org/sepln/ojs/ojs/index.php/pln/article/view/6760"
+  abstract: "This paper summarizes the main findings of ADoBo 2025, the shared task on anglicism identification in Spanish proposed in the context of IberLEF 2025. Participants of ADoBo 2025 were asked to detect English lexical borrowings (or anglicisms) from a collection of Spanish journalistic texts. Five teams submitted their solutions for the test phase. Proposed systems included LLMs, deep learning models, Transformer-based models and rule-based systems. The results range from F1 scores of 0.17 to 0.99, which showcases the variability in performance different systems can have for this task."
+  bibtex: |
+    @article{alvarez-mellado-etal-2025-overview,
+        title = "Overview of {AD}o{B}o at {I}ber{LEF} 2025: Automatic Detection of Anglicisms in {S}panish",
+        author = "{\'A}lvarez Mellado, Elena and Porta Zamorano, Jordi and Lignos, Constantine and Gonzalo Arroyo, Julio",
+        journal = "Procesamiento del Lenguaje Natural",
+        volume = "75",
+        year = "2025",
+        url = "http://journal.sepln.org/sepln/ojs/ojs/index.php/pln/article/view/6760"
+    }
+- id: acl2025_1
+  title: "Evaluating Sequence Labeling on the basis of Information Theory"
+  authors:
+  - "Enrique Amigó"
+  - "Elena Álvarez Mellado"
+  - "Julio Gonzalo"
+  - "Jorge Carrillo-de-Albornoz"
+  venue: "Proceedings of the 63rd Annual Meeting of the Association for Computational Linguistics (ACL 2025): Long Papers"
+  short: "ACL 2025"
+  date: '2025-06-30'
+  type: conference
+  featured: true
+  links:
+  - label: pdf
+    url: "https://aclanthology.org/2025.acl-long.1351/"
+  abstract: "Various metrics exist for evaluating sequence labeling problems (strict span matching, token oriented metrics, token concurrence in sequences, etc.), each of them focusing on certain aspects of the task. In this paper, we define a comprehensive set of formal properties that captures the strengths and weaknesses of the existing metric families and prove that none of them is able to satisfy all properties simultaneously. We argue that it is necessary to measure how much information (correct or noisy) each token in the sequence contributes depending on different aspects such as sequence length, number of tokens annotated by the system, token specificity, etc. On this basis, we introduce the Sequence Labelling Information Contrast Model (SL-ICM), a novel metric based on information theory for evaluating sequence labeling tasks. Our formal analysis and experimentation show that the proposed metric satisfies all properties simultaneously."
+  bibtex: |
+    @inproceedings{amigo-etal-2025-evaluating,
+        title = "Evaluating Sequence Labeling on the basis of Information Theory",
+        author = "Amig{\'o}, Enrique  and
+          {\'A}lvarez-Mellado, Elena  and
+          Gonzalo, Julio  and
+          Carrillo-de-Albornoz, Jorge",
+        editor = "Che, Wanxiang  and
+          Nabende, Joyce  and
+          Shutova, Ekaterina  and
+          Pilehvar, Mohammad Taher",
+        booktitle = "Proceedings of the 63rd Annual Meeting of the {A}ssociation for {C}omputational {L}inguistics (Volume 1: Long Papers)",
+        month = jul,
+        year = "2025",
+        address = "Vienna, Austria",
+        publisher = "Association for Computational Linguistics",
+        url = "https://aclanthology.org/2025.acl-long.1351/",
+        doi = "10.18653/v1/2025.acl-long.1351",
+        pages = "27849--27860",
+        ISBN = "979-8-89176-251-0"
+    }
+- id: acl2025_2
+  title: "ConLoan: A Contrastive Multilingual Dataset for Evaluating Loanwords"
+  authors:
+  - "Sina Ahmadi"
+  - "Micha David Hess"
+  - "Elena Álvarez-Mellado"
+  - "Alessia Battisti"
+  - "Cui Ding"
+  - "Anne Göhring"
+  - "Yingqiang Gao"
+  - "Zifan Jiang"
+  - "Andrianos Michail"
+  - "Peshmerge Morad"
+  - "Joel Niklaus"
+  - "Maria Christina Panagiotopoulou"
+  - "Stefano Perrella"
+  - "Juri Opitz"
+  - "Anastassia Shaitarova"
+  - "Rico Sennrich"
+  authors_short: "Sina Ahmadi, Micha David Hess, Elena Álvarez-Mellado, et al."
+  venue: "Proceedings of the 63rd Annual Meeting of the Association for Computational Linguistics (ACL 2025): Long Papers"
+  short: "ACL 2025"
+  date: '2025-06-28'
+  type: conference
+  featured: true
+  links:
+  - label: pdf
+    url: "https://aclanthology.org/2025.acl-long.1453/"
+  - label: code
+    url: "https://github.com/ZurichNLP/ConLoan"
+  abstract: "Lexical borrowing, the adoption of words from one language into another, is a ubiquitous linguistic phenomenon influenced by geopolitical, societal, and technological factors. This paper introduces ConLoan–a novel contrastive dataset comprising sentences with and without loanwords across 10 languages. Through systematic evaluation using this dataset, we investigate how state-of-the-art machine translation and language models process loanwords compared to their native alternatives. Our experiments reveal that these systems show systematic preferences for loanwords over native terms and exhibit varying performance across languages. These findings provide valuable insights for developing more linguistically robust NLP systems."
+  bibtex: |
+    @inproceedings{ahmadi-etal-2025-conloan,
+        title = "{C}on{L}oan: A Contrastive Multilingual Dataset for Evaluating Loanwords",
+        author = {Ahmadi, Sina  and
+          Hess, Micha David  and
+          {\'A}lvarez-Mellado, Elena  and
+          Battisti, Alessia  and
+          Ding, Cui  and
+          G{\"o}hring, Anne  and
+          Gao, Yingqiang  and
+          Jiang, Zifan  and
+          Michail, Andrianos  and
+          Morad, Peshmerge  and
+          Niklaus, Joel  and
+          Panagiotopoulou, Maria Christina  and
+          Perrella, Stefano  and
+          Opitz, Juri  and
+          Shaitarova, Anastassia  and
+          Sennrich, Rico},
+        editor = "Che, Wanxiang  and
+          Nabende, Joyce  and
+          Shutova, Ekaterina  and
+          Pilehvar, Mohammad Taher",
+        booktitle = "Proceedings of the 63rd Annual Meeting of the {A}ssociation for {C}omputational {L}inguistics (Volume 1: Long Papers)",
+        month = jul,
+        year = "2025",
+        address = "Vienna, Austria",
+        publisher = "Association for Computational Linguistics",
+        url = "https://aclanthology.org/2025.acl-long.1453/",
+        doi = "10.18653/v1/2025.acl-long.1453",
+        pages = "30070--30090",
+        ISBN = "979-8-89176-251-0"
+    }
+- id: tesis
+  title: "Lexical borrowing detection as a sequence labeling task. Data, modeling and evaluation methods for anglicism retrieval in Spanish"
+  authors:
+  - "Elena Álvarez-Mellado"
+  venue: "PhD dissertation, School of Computer Science, UNED"
+  short: "PhD thesis"
+  date: '2025-05-27'
+  type: thesis
+  links:
+  - label: pdf
+    url: "/files/dissertation_EAM.pdf"
+  - label: slides
+    url: "/files/dissertation_slides_EAM.pdf"
+  abstract: "Languages do not exist in isolation. Languages coexist; speakers of different languages interact. Contact between languages is one of the major inducers of language change. Speakers may take words that belong to one language and incorporate them into another language, a process that is known as lexical borrowing. As lexical borrowings are a source of new words, the automatic identification of borrowings has been shown to be useful both for Linguistics (to assist data-driven research in contact linguistics, historical linguistics and lexicography) and in Natural Language Processing (as a pre-processing step for NLP downstream tasks, or when working on low-resource settings). However, previous work on lexical borrowing within Linguistics has mainly relied on manual inspection of corpora, an approach that is insufficient to account for an on-going and sparse phenomenon like borrowing incorporation. On the other hand, research within NLP has usually framed lexical borrowing identification\
+    \ as a word classification problem, in which isolated words deprived from context are classified as being a borrowing or not. This approach ignores the fact that context is key when deciding whether a given word is a borrowing or not, and is insufficient to account for multiword borrowings, adjacency or contextual ambiguity, which are all prevalent phenomena in real-world data. This dissertation aims to provide computer-assisted methods for automatically retrieving lexical borrowings from text, with a focus on the identification of English lexical borrowings (or anglicisms) in Spanish. Contrary to previous work, we propose to frame lexical borrowing identification as a sequence labeling task, in which relevant spans of text are retrieved from sentences, in a similar fashion to how named entity recognition and multiword expressions are handled. In the first half of this dissertation, we propose methods for collecting and annotating datasets of lexical borrowings in context, and apply\
+    \ them to produce COALAS, a novel corpus of Spanish journalistic texts annotated with anglicisms using BIO encoding. We use COALAS to analyze the performance and errors of several supervised sequence labeling models (CRF, BiLSTM-CRF, and Transformer-based models) and a large language model on a few-shot approach (8B Llama3). Our results show that a BiLSTM-CRF model fed with word and subword embeddings outperforms all other models (including Transformer-based models and the LLM, which performs poorly), and that all models are sensitive in varying degrees to capitalization, sentence position and shape. In the second half of this dissertation, we explore the limitations that standard evaluation based on aggregated metrics produces when evaluating sequence labeling models in general and lexical borrowing identification systems in particular. We propose an evaluation methodology based on formal dimensions to characterize spans in sequence labeling tasks and apply it to build BLAS, a linguistically-motivated\
+    \ benchmark for anglicism identification in Spanish that can predict how a system will generalize to outside data. Finally, we present Observatorio Lázaro, an observatory of anglicism usage in the Spanish press that implements the techniques and resources introduced in the course of this dissertation. The observatory monitors the daily usage of English lexical borrowings in the Spanish press and detects novel anglicisms that appear in Spanish newspapers. As of February 2025, it has registered more than 1,400,000 occurrences of anglicisms since it was launched (with an average of 1,050 anglicisms retrieved daily; 450 of them unique, 45 of those previously unattested), which, to the best of our knowledge, makes Observatorio Lázaro the largest continuously-growing self-populating context-based database of anglicism usage ever compiled. The results of this dissertation show that automatic identification of borrowings can indeed be framed as a sequence labeling task and that this approach\
+    \ is better suited than previous methods for capturing the linguistic nuances of borrowing usage in the wild and can successfully be applied to real-world scenarios."
+  bibtex: |
+    @phdthesis{alvarez-mellado-2025-lexical,
+        title = "Lexical borrowing detection as a sequence labeling task. Data, modeling and evaluation methods for anglicism retrieval in {S}panish",
+        author = "{\'A}lvarez-Mellado, Elena",
+        school = "Universidad Nacional de Educaci{\'o}n a Distancia (UNED)",
+        year = "2025",
+        url = "https://lirondos.github.io/files/dissertation_EAM.pdf"
+    }
+- id: sepln2024
+  title: "Characterizing Spans for Sequence Labeling: A Case on Anglicism Detection"
+  authors:
+  - "Elena Álvarez-Mellado"
+  - "Julio Gonzalo"
+  venue: "Procesamiento del lenguaje natural (SEPLN 2024): Vol. 73, p. 235-246"
+  short: "SEPLN 2024"
+  date: '2024-09-25'
+  type: conference
+  links:
+  - label: pdf
+    url: "http://journal.sepln.org/sepln/ojs/ojs/index.php/pln/article/view/6613"
+  bibtex: |
+    @article{alvarez-mellado-gonzalo-2024-characterizing,
+        title = "Characterizing Spans for Sequence Labeling: A Case on Anglicism Detection",
+        author = "{\'A}lvarez-Mellado, Elena and Gonzalo, Julio",
+        journal = "Procesamiento del Lenguaje Natural",
+        volume = "73",
+        pages = "235--246",
+        year = "2024",
+        url = "http://journal.sepln.org/sepln/ojs/ojs/index.php/pln/article/view/6613"
+    }
+- id: lrec2024
+  title: "CoNLL#: Fine-grained Error Analysis and a Corrected Test Set for CoNLL-03 English"
+  authors:
+  - "Andrew Rueda"
+  - "Elena Álvarez Mellado"
+  - "Constantine Lignos"
+  venue: "Proceedings of the 2024 Joint International Conference on Computational Linguistics, Language Resources and Evaluation (LREC-COLING 2024)"
+  short: "LREC-COLING 2024"
+  date: '2024-05-25'
+  type: conference
+  links:
+  - label: pdf
+    url: "https://aclanthology.org/2024.lrec-main.330/"
+  bibtex: |
+    @inproceedings{rueda-etal-2024-conll,
+        title = "{C}o{NLL}{\#}: Fine-grained Error Analysis and a Corrected Test Set for {C}o{NLL}-03 {E}nglish",
+        author = "Rueda, Andrew  and
+          Alvarez-Mellado, Elena  and
+          Lignos, Constantine",
+        editor = "Calzolari, Nicoletta  and
+          Kan, Min-Yen  and
+          Hoste, Veronique  and
+          Lenci, Alessandro  and
+          Sakti, Sakriani  and
+          Xue, Nianwen",
+        booktitle = "Proceedings of the 2024 Joint International Conference on Computational Linguistics, Language Resources and Evaluation ({LREC}-{COLING} 2024)",
+        month = may,
+        year = "2024",
+        address = "Torino, Italia",
+        publisher = "ELRA and ICCL",
+        url = "https://aclanthology.org/2024.lrec-main.330/",
+        pages = "3718--3728"
+    }
+- id: lrec2022
+  title: "Borrowing or Codeswitching? Annotating for Finer-Grained Distinctions in Language Mixing"
+  authors:
+  - "Elena Álvarez Mellado"
+  - "Constantine Lignos"
+  venue: "Proceedings of the Thirteenth Language Resources and Evaluation Conference (LREC 2022)"
+  short: "LREC 2022"
+  date: '2022-05-25'
+  type: conference
+  featured: true
+  links:
+  - label: pdf
+    url: "https://aclanthology.org/2022.lrec-1.342/"
+  - label: code
+    url: "https://github.com/lirondos/borrowing-or-codeswitching"
+  - label: video
+    url: "https://www.youtube.com/watch?v=Rhep2Lk6o0Q&ab_channel=Elena%C3%81lvarezMellado"
+  bibtex: |
+    @inproceedings{alvarez-mellado-lignos-2022-borrowing,
+        title = "Borrowing or Codeswitching? Annotating for Finer-Grained Distinctions in Language Mixing",
+        author = "Alvarez-Mellado, Elena  and
+          Lignos, Constantine",
+        editor = "Calzolari, Nicoletta  and
+          B{\'e}chet, Fr{\'e}d{\'e}ric  and
+          Blache, Philippe  and
+          Choukri, Khalid  and
+          Cieri, Christopher  and
+          Declerck, Thierry  and
+          Goggi, Sara  and
+          Isahara, Hitoshi  and
+          Maegaard, Bente  and
+          Mariani, Joseph  and
+          Mazo, H{\'e}l{\`e}ne  and
+          Odijk, Jan  and
+          Piperidis, Stelios",
+        booktitle = "Proceedings of the Thirteenth Language Resources and Evaluation Conference",
+        month = jun,
+        year = "2022",
+        address = "Marseille, France",
+        publisher = "European Language Resources Association",
+        url = "https://aclanthology.org/2022.lrec-1.342/",
+        pages = "3195--3201"
+    }
+- id: acl2022
+  title: "Detecting Unassimilated Borrowings in Spanish: An Annotated Corpus and Approaches to Modeling"
+  authors:
+  - "Elena Álvarez Mellado"
+  - "Constantine Lignos"
+  venue: "Proceedings of the 60th Annual Meeting of the Association for Computational Linguistics (ACL 2022): Long Papers"
+  short: "ACL 2022"
+  date: '2022-05-24'
+  type: conference
+  featured: true
+  links:
+  - label: pdf
+    url: "https://aclanthology.org/2022.acl-long.268/"
+  - label: code
+    url: "https://github.com/lirondos/coalas"
+  - label: poster
+    url: "/files/acl2022_poster.pdf"
+  - label: video
+    url: "https://youtu.be/nbKe1HfkZkk"
+  abstract: "This work presents a new resource for borrowing identification and analyzes the performance and errors of several models on this task. We introduce a new annotated corpus of Spanish newswire rich in unassimilated lexical borrowings—words from one language that are introduced into another without orthographic adaptation—and use it to evaluate how several sequence labeling models (CRF, BiLSTM-CRF, and Transformer-based models) perform. The corpus contains 370,000 tokens and is larger, more borrowing-dense, OOV-rich, and topic-varied than previous corpora available for this task. Our results show that a BiLSTM-CRF model fed with subword embeddings along with either Transformerbased embeddings pretrained on codeswitched data or a combination of contextualized word embeddings outperforms results obtained by a multilingual BERT-based model."
+  bibtex: |
+    @inproceedings{alvarez-mellado-lignos-2022-detecting,
+        title = "Detecting Unassimilated Borrowings in {S}panish: {A}n Annotated Corpus and Approaches to Modeling",
+        author = "{\'A}lvarez-Mellado, Elena  and
+          Lignos, Constantine",
+        editor = "Muresan, Smaranda  and
+          Nakov, Preslav  and
+          Villavicencio, Aline",
+        booktitle = "Proceedings of the 60th Annual Meeting of the {A}ssociation for {C}omputational {L}inguistics (Volume 1: Long Papers)",
+        month = may,
+        year = "2022",
+        address = "Dublin, Ireland",
+        publisher = "Association for Computational Linguistics",
+        url = "https://aclanthology.org/2022.acl-long.268/",
+        doi = "10.18653/v1/2022.acl-long.268",
+        pages = "3868--3888"
+    }
+- id: peterlang2022
+  title: "Aproximaciones cuantitativas al estudio del anglicismo"
+  authors:
+  - "Elena Álvarez Mellado"
+  venue: "In F. Rodríguez (ed.), Anglicismos en español contemporáneo: Una visión panorámica, Peter Lang"
+  short: "Chapter 2022"
+  short_es: "Capítulo 2022"
+  date: '2022-01-02'
+  type: chapter
+  bibtex: |
+    @incollection{alvarez-mellado-2022-aproximaciones,
+        title = "Aproximaciones cuantitativas al estudio del anglicismo",
+        author = "{\'A}lvarez Mellado, Elena",
+        editor = "Rodr{\'i}guez, F.",
+        booktitle = "Anglicismos en espa{\~n}ol contempor{\'a}neo: Una visi{\'o}n panor{\'a}mica",
+        publisher = "Peter Lang",
+        year = "2022"
+    }
+- id: akal2022
+  title: "Aplicaciones tecnológicas de la Lingüística"
+  authors:
+  - "Elena Álvarez Mellado"
+  venue: "In B. Marqueta, N. López & A. Ariño (eds.), Avances de la Lingüística y su aplicación didáctica, Akal"
+  short: "Chapter 2022"
+  short_es: "Capítulo 2022"
+  date: '2022-01-01'
+  type: chapter
+  bibtex: |
+    @incollection{alvarez-mellado-2022-aplicaciones,
+        title = "Aplicaciones tecnol{\'o}gicas de la Ling{\"u}{\'i}stica",
+        author = "{\'A}lvarez Mellado, Elena",
+        editor = "Marqueta, B. and L{\'o}pez, N. and Ari{\~n}o, A.",
+        booktitle = "Avances de la Ling{\"u}{\'i}stica y su aplicaci{\'o}n did{\'a}ctica",
+        publisher = "Akal",
+        year = "2022"
+    }
+- id: iberlef2021
+  title: "Overview of ADoBo 2021: Automatic Detection of Unassimilated Borrowings in the Spanish Press"
+  authors:
+  - "Elena Álvarez Mellado"
+  - "Luis Espinosa Anke"
+  - "Julio Gonzalo Arroyo"
+  - "Constantine Lignos"
+  - "Jordi Porta Zamorano"
+  venue: "Procesamiento del Lenguaje Natural (SEPLN 2021): Vol. 67 , p. 277-285"
+  short: "SEPLN 2021"
+  date: '2021-09-20'
+  type: conference
+  links:
+  - label: pdf
+    url: "http://journal.sepln.org/sepln/ojs/ojs/index.php/pln/article/view/6396/3816"
+  - label: slides
+    url: "/files/adobo2021.pdf"
+  - label: video
+    url: "https://youtu.be/k6w9Kbv5-Is"
+  abstract: "This paper summarizes the main ﬁndings of the ADoBo 2021 shared task, proposed in the context of IberLef 2021. In this task, we invited participants to detect lexical borrowings (coming mostly from English) in Spanish newswire texts. This task was framed as a sequence classiﬁcation problem using BIO encoding. We provided participants with an annotated corpus of lexical borrowings which we split into training, development and test splits. We received submissions from 4 teams with 9 diﬀerent system runs overall. The results, which range from F1 scores of 37 to 85, suggest that this is a challenging task, especially when out-of-domain or OOV words are considered, and that traditional methods informed with lexicographic in-formation would beneﬁt from taking advantage of current NLP trends."
+  bibtex: |
+    @article{alvarez-mellado-etal-2021-overview,
+        title = "Overview of {AD}o{B}o 2021: Automatic Detection of Unassimilated Borrowings in the {S}panish Press",
+        author = "{\'A}lvarez Mellado, Elena and Espinosa Anke, Luis and Gonzalo Arroyo, Julio and Lignos, Constantine and Porta Zamorano, Jordi",
+        journal = "Procesamiento del Lenguaje Natural",
+        volume = "67",
+        pages = "277--285",
+        year = "2021",
+        url = "http://journal.sepln.org/sepln/ojs/ojs/index.php/pln/article/view/6396"
+    }
+- id: scil
+  title: "Extracting English Lexical Borrowings from Spanish Newswire"
+  authors:
+  - "Elena Álvarez-Mellado"
+  venue: "Proceedings of the Society for Computation in Linguistics (SCiL 2021): Vol. 4 , Article 41"
+  short: "SCiL 2021"
+  date: '2021-02-10'
+  type: conference
+  links:
+  - label: pdf
+    url: "https://aclanthology.org/2021.scil-1.40/"
+  - label: poster
+    url: "/files/scil2021_poster.pdf"
+  abstract: "In this work, we present: (1) a corpus of European Spanish newswire annotated with anglicisms; (2) a sequence labeling model to extract English lexical borrowings (or anglicisms) from Spanish newswire; and (3) a tracking corpus of anglicism usage in the Spanish press."
+  bibtex: |
+    @inproceedings{mellado-2021-extracting,
+        title = "Extracting {E}nglish lexical borrowings from {S}panish newswire",
+        author = "{\'A}lvarez Mellado, Elena",
+        editor = "Ettinger, Allyson  and
+          Pavlick, Ellie  and
+          Prickett, Brandon",
+        booktitle = "Proceedings of the Society for Computation in Linguistics 2021",
+        month = feb,
+        year = "2021",
+        address = "Online",
+        publisher = "Association for Computational Linguistics",
+        url = "https://aclanthology.org/2021.scil-1.40/",
+        pages = "384--386"
+    }
+- id: lre2021
+  title: "TEI-friendly annotation scheme for medieval named entities: a case on a Spanish medieval corpus"
+  authors:
+  - "Elena Álvarez Mellado"
+  - "M. Luisa Díez Platas"
+  - "Pablo Ruiz Fabo"
+  - "Helena Bermúdez"
+  - "Salvador Ros Muñoz"
+  - "Elena González-Blanco"
+  venue: "Language Resources and Evaluation, Vol. 55, p. 525-549"
+  short: "LRE 2021"
+  date: '2021-02-01'
+  type: journal
+  links:
+  - label: link
+    url: "https://doi.org/10.1007/s10579-020-09516-2"
+  bibtex: |
+    @article{alvarez-mellado-etal-2021-tei,
+        title = "{TEI}-friendly annotation scheme for medieval named entities: a case on a {S}panish medieval corpus",
+        author = "{\'A}lvarez-Mellado, Elena and D{\'i}ez-Platas, Mar{\'i}a Luisa and Ruiz-Fabo, Pablo and Berm{\'u}dez, Helena and Ros, Salvador and Gonz{\'a}lez-Blanco, Elena",
+        journal = "Language Resources and Evaluation",
+        volume = "55",
+        number = "2",
+        pages = "525--549",
+        year = "2021",
+        publisher = "Springer",
+        doi = "10.1007/s10579-020-09516-2"
+    }
+- id: tonos2021
+  title: "Origen y comportamiento del formante -exit en español"
+  authors:
+  - "María del Carmen Méndez Santos"
+  - "Elena Álvarez Mellado"
+  venue: "Tonos Digital. Revista Electrónica de Estudios Filológicos, Universidad de Murcia"
+  short: "Tonos 2021"
+  date: '2021-01-01'
+  type: journal
+  links:
+  - label: link
+    url: "http://rua.ua.es/dspace/handle/10045/113560"
+  bibtex: |
+    @article{mendez-santos-alvarez-mellado-2021-origen,
+        title = "Origen y comportamiento del formante -exit en espa{\~n}ol",
+        author = "M{\'e}ndez Santos, Mar{\'i}a del Carmen and {\'A}lvarez Mellado, Elena",
+        journal = "Tonos Digital. Revista Electr{\'o}nica de Estudios Filol{\'o}gicos",
+        year = "2021",
+        issn = "1577-6921",
+        url = "http://rua.ua.es/dspace/handle/10045/113560"
+    }
+- id: jasist2020
+  title: "Medieval Spanish (12th–15th centuries) named entity recognition and attribute annotation system based on contextual information"
+  authors:
+  - "M. Luisa Díez Platas"
+  - "Salvador Ros Muñoz"
+  - "Elena González-Blanco"
+  - "Pablo Ruiz Fabo"
+  - "Elena Álvarez Mellado"
+  venue: "Journal of the Association for Information Science and Technology, Vol. 72, p. 224-238"
+  short: "JASIST 2020"
+  date: '2020-08-01'
+  type: journal
+  links:
+  - label: link
+    url: "https://doi.org/10.1002/asi.24399"
+  bibtex: |
+    @article{diez-platas-etal-2020-medieval,
+        title = "Medieval {S}panish (12th--15th centuries) named entity recognition and attribute annotation system based on contextual information",
+        author = "D{\'i}ez Platas, M. Luisa and Ros Mu{\~n}oz, Salvador and Gonz{\'a}lez-Blanco, Elena and Ruiz Fabo, Pablo and {\'A}lvarez Mellado, Elena",
+        journal = "Journal of the Association for Information Science and Technology",
+        volume = "72",
+        number = "2",
+        pages = "224--238",
+        year = "2020",
+        publisher = "Wiley",
+        doi = "10.1002/asi.24399"
+    }
+- id: iberlef
+  title: "Two models for Named Entity Recognition in Spanish: submission for the CAPITEL Shared Task at IberLEF 2020"
+  authors:
+  - "Elena Álvarez-Mellado"
+  venue: "Proceedings of the Iberian Languages Evaluation Forum"
+  short: "IberLEF 2020"
+  date: '2020-06-01'
+  type: conference
+  links:
+  - label: pdf
+    url: "http://ceur-ws.org/Vol-2664/capitel_paper5.pdf"
+  abstract: "This paper documents two sequence-labeling models for NER in Spanish: a conditional random field model with handcrafted features and a BiLSTM-CRF model with word and character embeddings. Both models were trained and tested using CAPITEL (an annotated corpus of newswire written in European Spanish) and were submitted to the shared task on Spanish NER at IberLEF 2020. The best result was obtained by the CRF model, which produced an F1 score of 84.39 on the test set and was ranked #6 on the shared task."
+  bibtex: |
+    @inproceedings{alvarez-mellado-2020-two,
+        title = "Two models for Named Entity Recognition in {S}panish: submission for the {CAPITEL} Shared Task at {I}ber{LEF} 2020",
+        author = "{\'A}lvarez-Mellado, Elena",
+        booktitle = "Proceedings of the Iberian Languages Evaluation Forum (IberLEF 2020)",
+        series = "CEUR Workshop Proceedings",
+        volume = "2664",
+        year = "2020",
+        url = "http://ceur-ws.org/Vol-2664/capitel_paper5.pdf"
+    }
+- id: lazaro
+  title: "Lázaro: An Extractor of Emergent Anglicisms in Spanish Newswire"
+  authors:
+  - "Elena Álvarez-Mellado"
+  venue: "Computational Linguistics MS thesis, Department of Computer Science, Brandeis University"
+  short: "MS thesis"
+  date: '2020-05-15'
+  type: thesis
+  note: "Advisor: Constantine Lignos"
+  links:
+  - label: pdf
+    url: "/files/lazaro_thesis.pdf"
+  - label: code
+    url: "https://github.com/lirondos/lazaro"
+  - label: slides
+    url: "/files/lazaro_slides.pdf"
+  abstract: "The use of lexical borrowings from English (often called anglicisms) in the Spanish press evokes great interest, both in the Hispanic linguistics community and among the general public. Anglicism usage in Spanish language has been previously studied within the field of corpus linguistics. Prior work has traditionally relied on manual inspection of corpora, with the limitations that implies. This thesis proposes a model for automatic extraction of unadapted anglicisms in Spanish newswire. This thesis introduces: (1) an annotated corpus of 21,570 newspaper headlines (325,665 tokens) written in European Spanish annotated with unadapted anglicisms and (2) two sequence-labeling models to perform automatic extraction of unadapted anglicisms: a conditional random field model with handcrafted features and a BiLSTM-CRF model with word and character embeddings. The best results are obtained by the CRF model, with an F1 score of 89.60 on the development set and 87.82 on the test set. Finally,\
+    \ a practical application of the CRF model is presented: an automatic pipeline that performs daily extraction of anglicisms from the main national newspapers of Spain."
+  bibtex: |
+    @mastersthesis{alvarez-mellado-2020-lazaro,
+        title = "L{\'a}zaro: An Extractor of Emergent Anglicisms in {S}panish Newswire",
+        author = "{\'A}lvarez-Mellado, Elena",
+        school = "Brandeis University",
+        year = "2020",
+        url = "https://lirondos.github.io/files/lazaro_thesis.pdf"
+    }
+- id: anglicisms
+  title: "An Annotated Corpus of Emerging Anglicisms in Spanish Newspaper Headlines"
+  authors:
+  - "Elena Álvarez-Mellado"
+  venue: "Proceedings of the 4th Workshop on Computational Approaches to Code Switching at LREC2020"
+  short: "CALCS 2020"
+  date: '2020-03-02'
+  type: conference
+  links:
+  - label: pdf
+    url: "https://www.aclweb.org/anthology/2020.calcs-1.1/"
+  - label: code
+    url: "https://github.com/lirondos/lazaro"
+  abstract: "The extraction of anglicisms (lexical borrowings from English) is relevant both for lexicographic purposes and for NLP downstream tasks. We introduce a corpus of European Spanish newspaper headlines annotated with anglicisms and a baseline model for anglicism extraction. In this paper we present: (1) a corpus of 21,570 newspaper headlines written in European Spanish annotated with emergent anglicisms and (2) a conditional random field baseline model with handcrafted features for anglicism extraction. We present the newspaper headlines corpus, describe the annotation tagset and guidelines and introduce a CRF model that can serve as baseline for the task of detecting anglicisms. The presented work is a first step towards the creation of an anglicism extractor for Spanish newswire."
+  bibtex: |
+    @inproceedings{alvarez-mellado-2020-annotated,
+        title = "An Annotated Corpus of Emerging Anglicisms in {S}panish Newspaper Headlines",
+        author = "Alvarez-Mellado, Elena",
+        editor = "Solorio, Thamar  and
+          Choudhury, Monojit  and
+          Bali, Kalika  and
+          Sitaram, Sunayana  and
+          Das, Amitava  and
+          Diab, Mona",
+        booktitle = "Proceedings of the 4th Workshop on Computational Approaches to Code Switching",
+        month = may,
+        year = "2020",
+        address = "Marseille, France",
+        publisher = "European Language Resources Association",
+        url = "https://aclanthology.org/2020.calcs-1.1/",
+        pages = "1--8",
+        language = "eng",
+        ISBN = "979-10-95546-66-5"
+    }
+- id: political
+  title: "A corpus of Spanish political speeches from 1937 to 2019"
+  authors:
+  - "Elena Álvarez-Mellado"
+  venue: "Proceedings of the 12th Conference on Language Resources and Evaluation Conference (LREC2020)"
+  short: "LREC 2020"
+  date: '2020-02-02'
+  type: conference
+  links:
+  - label: pdf
+    url: "https://www.aclweb.org/anthology/2020.lrec-1.116/"
+  - label: code
+    url: "https://github.com/lirondos/discursos-de-navidad"
+  abstract: "This paper documents a corpus of political speeches in Spanish. The documents in the corpus belong to the Christmas speeches that have been delivered yearly by the head of state of Spain since 1937. The historical period covered by these speeches ranges from the Spanish Civil War and the Francoist dictatorship up until today. As a result, the corpus reflects some of the most significant events and political changes in the recent history of Spain. Up until now, the speeches as a whole had not been collected into a single, systematic and reusable resource, as most of the texts were scattered among different sources. The paper describes: (1) the composition of the corpus; (2) the Python interface that facilitates querying and analyzing the corpus using the NLTK and spaCy libraries and (3) a set of HTML visualizations aimed at the general public to navigate the corpus and explore differences between TF-IDF frequencies."
+  bibtex: |
+    @inproceedings{alvarez-mellado-2020-corpus,
+        title = "A Corpus of {S}panish Political Speeches from 1937 to 2019",
+        author = "{\'A}lvarez-Mellado, Elena",
+        editor = "Calzolari, Nicoletta  and
+          B{\'e}chet, Fr{\'e}d{\'e}ric  and
+          Blache, Philippe  and
+          Choukri, Khalid  and
+          Cieri, Christopher  and
+          Declerck, Thierry  and
+          Goggi, Sara  and
+          Isahara, Hitoshi  and
+          Maegaard, Bente  and
+          Mariani, Joseph  and
+          Mazo, H{\'e}l{\`e}ne  and
+          Moreno, Asuncion  and
+          Odijk, Jan  and
+          Piperidis, Stelios",
+        booktitle = "Proceedings of the Twelfth Language Resources and Evaluation Conference",
+        month = may,
+        year = "2020",
+        address = "Marseille, France",
+        publisher = "European Language Resources Association",
+        url = "https://aclanthology.org/2020.lrec-1.116/",
+        pages = "928--932",
+        language = "eng",
+        ISBN = "979-10-95546-34-4"
+    }
+- id: louhi
+  title: "Assessing the Efficacy of Clinical Sentiment Analysis and Topic Extraction in Psychiatric Readmission Risk Prediction"
+  authors:
+  - "Elena Álvarez-Mellado"
+  - "Eben Holderness"
+  - "Nicholas Miller"
+  - "Fyonn Dhang"
+  - "Philip Cawkwell"
+  - "Kirsten Bolton"
+  - "James Pustejovsky"
+  - "Mei-Hua Hall"
+  venue: "Proceedings of the 10th International Workshop on Health Text Mining and Information Analysis at EMNLP2019"
+  short: "LOUHI 2019"
+  date: '2019-08-10'
+  type: conference
+  links:
+  - label: pdf
+    url: "https://www.aclweb.org/anthology/D19-6211/"
+  abstract: "Predicting which patients are more likely to be readmitted to a hospital within 30 days after discharge is a valuable piece of information in clinical decision-making. Building a successful readmission risk classifier based on the content of Electronic Health Records (EHRs) has proved, however, to be a challenging task. Previously explored features include mainly structured information, such as sociodemographic data, comorbidity codes and physiological variables. In this paper we assess incorporating additional clinically interpretable NLP-based features such as topic extraction and clinical sentiment analysis to predict early readmission risk in psychiatry patients."
+  bibtex: |
+    @inproceedings{alvarez-mellado-etal-2019-assessing,
+        title = "Assessing the Efficacy of Clinical Sentiment Analysis and Topic Extraction in Psychiatric Readmission Risk Prediction",
+        author = "Alvarez-Mellado, Elena  and
+          Holderness, Eben  and
+          Miller, Nicholas  and
+          Dhang, Fyonn  and
+          Cawkwell, Philip  and
+          Bolton, Kirsten  and
+          Pustejovsky, James  and
+          Hall, Mei-Hua",
+        editor = "Holderness, Eben  and
+          Jimeno Yepes, Antonio  and
+          Lavelli, Alberto  and
+          Minard, Anne-Lyse  and
+          Pustejovsky, James  and
+          Rinaldi, Fabio",
+        booktitle = "Proceedings of the Tenth International Workshop on Health Text Mining and Information Analysis ({LOUHI} 2019)",
+        month = nov,
+        year = "2019",
+        address = "Hong Kong",
+        publisher = "Association for Computational Linguistics",
+        url = "https://aclanthology.org/D19-6211/",
+        doi = "10.18653/v1/D19-6211",
+        pages = "81--86"
+    }
+- id: aracne
+  title: "Aracne: estudio de la variación lingüística en la prensa española entre 1914 y 2014 (Aracne: a study of language change in the Spanish press between 1914 and 2014)"
+  authors:
+  - "Elena Álvarez-Mellado"
+  - "Leticia Martín-Fuertes Moreno"
+  venue: "Artnodes 22 (2018), ISSN 1695-5951"
+  short: "Artnodes"
+  date: '2018-11-20'
+  type: journal
+  links:
+  - label: pdf
+    url: "https://artnodes.uoc.edu/articles/abstract/10.7238/a.v0i22.3209/"
+  abstract: "Aracne es un proyecto de lingüística de corpus que tiene como propósito medir cuantitativamente cómo ha evolucionado el lenguaje de la prensa española entre 1914 y 2014, con especial atención a los rasgos de riqueza léxica. El proyecto ha consistido en la creación de un corpus de prensa de dos millones de palabras, confeccionado a partir de noticias extraídas de las hemerotecas de cuatro periódicos centenarios (El Norte de Castilla, El Diario de Mallorca, El Heraldo de Aragón y La Vanguardia). A partir de este corpus, se han obtenido distintas medidas de riqueza por décadas (variación, densidad léxica y complejidad de los artículos) y se han comparado los valores obtenidos en las distintas épocas. Los resultados muestran que la riqueza y la complejidad de los textos periodísticos se han mantenido notablemente estables en los últimos cien años."
+  bibtex: |
+    @article{alvarez-mellado-martin-fuertes-2018-aracne,
+        title = "Aracne: estudio de la variaci{\'o}n ling{\"u}{\'i}stica en la prensa espa{\~n}ola entre 1914 y 2014",
+        author = "{\'A}lvarez-Mellado, Elena and Mart{\'i}n-Fuertes Moreno, Leticia",
+        journal = "Artnodes",
+        number = "22",
+        year = "2018",
+        issn = "1695-5951",
+        url = "https://artnodes.uoc.edu/articles/abstract/10.7238/a.v0i22.3209/"
+    }
+- id: anatomia2016
+  title: "Anatomía de la lengua"
+  authors:
+  - "Elena Álvarez Mellado"
+  - "Eduardo Basterrechea"
+  venue: "Larousse-Vox, 256 p. ISBN 978-84-9974-216-8"
+  short: "Book 2016"
+  short_es: "Libro 2016"
+  date: '2016-01-01'
+  type: book
+  links:
+  - label: link
+    url: "https://books.google.com/books?id=FzbeDgAAQBAJ"
+  bibtex: |
+    @book{alvarez-mellado-basterrechea-2016-anatomia,
+        title = "Anatom{\'i}a de la lengua",
+        author = "{\'A}lvarez Mellado, Elena and Basterrechea, Eduardo",
+        publisher = "Larousse-Vox",
+        year = "2016",
+        isbn = "978-84-9974-216-8"
+    }
+- id: conjugar2012
+  title: "Aprende a conjugar el verbo en español"
+  authors:
+  - "Elena Álvarez Mellado"
+  - "Daniel Ayuso de Santos"
+  - "Eduardo Basterrechea"
+  - "Elisa Borsari"
+  - "José Calvo Tello"
+  - "César José Gutiérrez"
+  - "Miguel Ortega"
+  - "Alejandro López de Pablos"
+  - "Rubén Pérez Ramón"
+  - "Luz Rello Sánchez"
+  - "Aitor Ruiz"
+  venue: "Molino de Ideas, 140 p. ISBN 978-84-937706-1-7"
+  short: "Book 2012"
+  short_es: "Libro 2012"
+  date: '2012-01-01'
+  type: book
+  bibtex: |
+    @book{alvarez-mellado-etal-2012-aprende,
+        title = "Aprende a conjugar el verbo en espa{\~n}ol",
+        author = "{\'A}lvarez Mellado, Elena and Ayuso de Santos, Daniel and Basterrechea, Eduardo and Borsari, Elisa and Calvo Tello, Jos{\'e} and Guti{\'e}rrez, C{\'e}sar Jos{\'e} and Ortega, Miguel and L{\'o}pez de Pablos, Alejandro and P{\'e}rez Ram{\'o}n, Rub{\'e}n and Rello S{\'a}nchez, Luz and Ruiz, Aitor",
+        publisher = "Molino de Ideas",
+        year = "2012",
+        isbn = "978-84-937706-1-7"
+    }
+- id: azrael
+  title: "AZRAEL: A-Z Reconocedor Automático del Español (Automatic Language Detector of Spanish)"
+  authors:
+  - "Elena Álvarez-Mellado"
+  venue: "VIII Certamen Arquímedes de Introducción a la Investigación Universitaria (2009)"
+  short: "Arquímedes"
+  date: '2009-11-10'
+  type: thesis
+  links:
+  - label: pdf
+    url: "/files/azrael_report.pdf"
+  - label: code
+    url: "https://github.com/lirondos/azrael"
+  - label: slides
+    url: "/files/azrael_slides.pdf"
+  - label: poster
+    url: "/files/azrael_poster.pdf"
+  abstract: "AZRAEL is a rule-based automatic language detector based on the syllable structure coded in Prolog. The first version only detected Spanish language and was released in 2009. Since then, French, Italian, Portuguese, Catalan, Latin and Basque language have been added to the project. The doc folder contains the report and poster for the 2009 version of AZRAEL. This project received in 2009 the First Award at the VIII Arquimedes Contest for Young Researchers awarded by the Spanish Ministry of Science and Education."
+  bibtex: |
+    @misc{alvarez-mellado-2009-azrael,
+        title = "{AZRAEL}: A-Z Reconocedor Autom{\'a}tico del Espa{\~n}ol",
+        author = "{\'A}lvarez-Mellado, Elena",
+        howpublished = "VIII Certamen Arqu{\'i}medes de Introducci{\'o}n a la Investigaci{\'o}n Universitaria",
+        year = "2009",
+        url = "https://lirondos.github.io/files/azrael_report.pdf"
+    }

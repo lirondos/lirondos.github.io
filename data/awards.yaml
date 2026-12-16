@@ -1,0 +1,53 @@
+# Honours and awards, newest first. url (optional) links the award name.
+- year: '2026'
+  title: "Outstanding thesis award (Premio extraordinario de doctorado)"
+  title_es: "Premio extraordinario de doctorado"
+  org: "UNED"
+- year: '2025'
+  title: "Honorable mention, best doctoral dissertation"
+  title_es: "Accésit a la mejor tesis doctoral"
+  org: "IUITLM, Universidad de Málaga"
+  url: "https://iuitlm.uma.es/ceremonia-de-la-cuarta-edicion-de-los-premios-adam-kilgariff/"
+- year: '2023'
+  title: "Honorary member"
+  title_es: "Socia de honor"
+  org: "Asociación Española de Traductores, Correctores e Intérpretes"
+  url: "https://asetrad.org/noticia?id=39"
+- year: '2022'
+  title: "Adam Kilgarriff Prize"
+  title_es: "Premio Adam Kilgarriff"
+  org: "Lexical Computing"
+  url: "https://kilgarriff.co.uk/prize/2022-winner-elena-alvarez-mellado/"
+- year: '2022'
+  title: "Premio Archiletras de la Lengua"
+  title_es: "Premio Archiletras de la Lengua de investigación"
+  org: "Revista Archiletras"
+  url: "https://youtu.be/HVjkibGCz_I?t=1721"
+- year: '2022'
+  title: "Generation Google Scholarship for Women in Computer Science"
+  org: "Google"
+- year: '2021'
+  title: "Hispanic Digital Humanities Award"
+  title_es: "Premio HDH"
+  org: "Asociación HDH"
+  url: "https://humanidadesdigitaleshispanicas.es/resolucion-convocatoria-de-la-ii-edicion-de-los-premios-hdh-2021/"
+- year: '2020'
+  title: "Outstanding Corpus Thesis Award (MS level)"
+  title_es: "Outstanding Corpus Thesis Award (máster)"
+  org: "Incheon National University"
+  url: "http://icr.or.kr/awards/"
+- year: '2020'
+  title: "Karen Spärck Jones Award for Outstanding Achievement"
+  org: "Brandeis University"
+- year: '2017'
+  title: "Premio Nacional de Periodismo Miguel Delibes"
+  org: "APV"
+  url: "https://www.youtube.com/watch?v=Kary75ryicg"
+- year: '2017'
+  title: "LaCaixa Scholarship for graduate studies in the US"
+  title_es: "Beca LaCaixa para estudios de posgrado en EE. UU."
+  org: "Fundación LaCaixa"
+- year: '2009'
+  title: "Arquímedes National Contest for Young Researchers (First prize)"
+  title_es: "Certamen Arquímedes de introducción a la investigación (Primer premio)"
+  org: ""

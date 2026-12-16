@@ -1,0 +1,29 @@
+# Teaching. Each course is listed once, with all the years you have taught it.
+# Courses appear in the order below. To add a year, add it to the list: ["2025–26", "2026–27", "2027–28"]
+# Fields:
+#   name / name_en:      course name in Spanish / English
+#   degree / degree_en:  degree in Spanish / English
+#   years:               list of academic years
+# The English page uses the _en fields; if one is missing, it shows the Spanish text.
+courses:
+  - name: "Lingüística general"
+    name_en: "General Linguistics"
+    degree: "Grado en Estudios Hispánicos"
+    degree_en: "BA in Hispanic Studies"
+    years: ["2025–26", "2026–27"]
+
+  - name: "Lingüística aplicada a la comunicación"
+    name_en: "Linguistics Applied to Communication"
+    degree: "Grado en Lenguas Modernas"
+    degree_en: "BA in Modern Languages"
+    years: ["2026–27"]
+
+  - name: "Comunicación intercultural"
+    name_en: "Intercultural Communication"
+    degree: "Grado en Estudios Internacionales; Traducción e Interpretación"
+    degree_en: "BA in International Studies; Translation and Interpreting"
+    years: ["2025–26", "2026–27"]
+
+# The note for students under the course list. Leave both empty ("") to hide it.
+#students: "I supervise BA (TFG) and MA (TFM) theses on computational linguistics, language contact and corpus methods. If you are interested, [write to me](mailto:elena.alvarezm@uam.es) with a short description of your idea."
+students_es: "Si te interesa hacer tu trabajo de fin de grado (TFG) o de máster (TFM) sobre lingüística computacional, contacto entre lenguas o neología, [escríbeme](mailto:elena.alvarezm@uam.es)."

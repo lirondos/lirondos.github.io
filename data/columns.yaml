@@ -1,0 +1,349 @@
+# All columns, articles and interviews, newest first.
+#   source: where it was published
+#   url:    optional; without it the title is not a link
+#   home: true -> also shown under "Selected journalism work" on the home page (same list as in the CV)
+#   note / note_es (optional): a short remark after the title
+- year: '2026'
+  title: "Lo correcto"
+  source: "elDiario.es"
+  url: "https://www.eldiario.es/opinion/zona-critica/correcto_129_12924795.html"
+  home: true
+- year: '2025'
+  title: "El ‘no’ del presidente"
+  source: "elDiario.es"
+  url: "https://www.eldiario.es/opinion/zona-critica/no-presidente_129_12572531.html"
+- year: '2025'
+  title: "Réquiem por un simio"
+  source: "elDiario.es"
+  url: "https://www.eldiario.es/opinion/zona-critica/requiem-simio_129_12181514.html"
+- year: '2025'
+  title: "¿Para qué estudiar sintaxis?"
+  source: "elDiario.es"
+  url: "https://www.eldiario.es/opinion/zona-critica/estudiar-sintaxis_129_12012965.html"
+  home: true
+- year: '2024'
+  title: "Nuevas palabras en el diccionario: hablemos de los cómos"
+  source: "elDiario.es"
+  url: "https://www.eldiario.es/opinion/zona-critica/nuevas-palabras-diccionario-hablemos-comos_129_11924314.html"
+- year: '2024'
+  title: "La biblioteca está en llamas y los sabios no han llegado"
+  source: "elDiario.es"
+  url: "https://www.eldiario.es/opinion/zona-critica/biblioteca-llamas-sabios-no-han-llegado_129_11871981.html"
+  home: true
+- year: '2024'
+  title: "Entrevista a Juan Carlos Moreno Cabrera"
+  source: "Archiletras"
+  url: "https://dialnet.unirioja.es/servlet/articulo?codigo=10137834"
+- year: '2024'
+  title: "Por sus ejemplos los conoceréis"
+  source: "elDiario.es"
+  url: "https://www.eldiario.es/opinion/zona-critica/ejemplos-conocereis_129_11753762.html"
+- year: '2024'
+  title: "Nosotros, las personas"
+  source: "elDiario.es"
+  url: "https://www.eldiario.es/opinion/zona-critica/personas_129_11629143.html"
+- year: '2024'
+  title: "Anatomía de un malentendido"
+  source: "Archiletras"
+  url: "https://dialnet.unirioja.es/servlet/articulo?codigo=10168228"
+- year: '2024'
+  title: "Los hablantes esféricos"
+  source: "Archiletras"
+  url: "https://dialnet.unirioja.es/servlet/articulo?codigo=9618086"
+- year: '2024'
+  title: "Entrevista a Felisa Verdejo"
+  source: "Archiletras"
+  url: "https://dialnet.unirioja.es/servlet/articulo?codigo=9233122"
+- year: '2023'
+  title: "Novedades en el diccionario: cinco claves lingüísticas"
+  source: "elDiario.es"
+  url: "https://www.eldiario.es/opinion/zona-critica/novedades-diccionario-cinco-claves-linguisticas_129_10732931.html"
+- year: '2023'
+  title: "Pulpos, loros y sistemas conversacionales"
+  source: "elDiario.es"
+  url: "https://www.eldiario.es/tecnologia/pulpos-loros-sistemas-conversacionales_1_10421262.html"
+  home: true
+- year: '2023'
+  title: "Evidencial, mi querido Watson"
+  source: "elDiario.es"
+  url: "https://www.eldiario.es/opinion/zona-critica/evidencial-querido-watson_129_10349768.html"
+- year: '2023'
+  title: "Yolanders, ayusers, errejoners"
+  source: "elDiario.es"
+  url: "https://www.eldiario.es/opinion/zona-critica/yolanders-ayusers-errejoners_129_10189626.html"
+- year: '2023'
+  title: "‘Monomarental’: del activismo al BOE"
+  source: "elDiario.es"
+  url: "https://www.eldiario.es/opinion/zona-critica/monomarental-activismo-boe_129_10096456.html"
+- year: '2023'
+  title: "‘Sólo’: la tilde que se resiste a morir"
+  source: "elDiario.es"
+  url: "https://www.eldiario.es/opinion/zona-critica/tilde-resiste-morir_129_10003431.html"
+- year: '2022'
+  title: "Ego"
+  source: "elDiario.es"
+  url: "https://www.eldiario.es/opinion/zona-critica/ego_129_9171225.html"
+- year: '2022'
+  title: "Entrevista a Ignacio Bosque"
+  source: "Archiletras"
+  url: "https://www.archiletras.com/actualidad/la-gramatica-es-un-gigantesco-rompecabezas-formado-por-un-numero-relativamente-pequeno-de-piezas/"
+  home: true
+- year: '2022'
+  title: "Donde habita el lenguaje"
+  source: "elDiario.es"
+  url: "https://www.eldiario.es/opinion/zona-critica/habita-lenguaje_129_8899842.html"
+- year: '2022'
+  title: "Todos decimos ‘mamá’"
+  source: "elDiario.es"
+  url: "https://www.eldiario.es/opinion/zona-critica/decimos-mama_129_8712253.html"
+- year: '2021'
+  title: "Bizarro: “Las palabras no somos estancas, evolucionamos”"
+  source: "elDiario.es"
+  url: "https://www.eldiario.es/opinion/zona-critica/bizarro-palabras-no-estancas-evolucionamos_129_8601427.html"
+- year: '2021'
+  title: "La fantasía de la España monolingüe"
+  source: "elDiario.es"
+  url: "https://www.eldiario.es/opinion/zona-critica/fantasia-espana-monolingue_129_8530274.html"
+- year: '2021'
+  title: "‘Verdul’ que te quiero ‘verdul’"
+  source: "elDiario.es"
+  url: "https://www.eldiario.es/opinion/zona-critica/verdul-quiero-verdul_129_8408504.html"
+- year: '2021'
+  title: "Entrevista a Esti Blanco-Elorrieta"
+  source: "Archiletras"
+  url: "https://www.archiletras.com/actualidad/esti-blanco-elorrieta/"
+- year: '2021'
+  title: "El arte de escribir titulares relevantes"
+  source: "elDiario.es"
+  url: "https://www.eldiario.es/opinion/zona-critica/arte-escribir-titulares-relevantes_129_8307960.html"
+- year: '2021'
+  title: "Lenguaje inclusivo: algunas claves lingüísticas"
+  source: "elDiario.es"
+  url: "https://www.eldiario.es/opinion/zona-critica/lenguaje-inclusivo-claves-linguisticas_129_8021559.html"
+  home: true
+- year: '2021'
+  title: "Donde nacen las preposiciones"
+  source: "elDiario.es"
+  url: "https://www.eldiario.es/opinion/zona-critica/nacen-preposiciones_129_7889864.html"
+- year: '2021'
+  title: "Radiografía del anglicismo en la prensa española"
+  source: "Archiletras"
+  url: "https://www.archiletras.com/firma/radiografia-del-anglicismo-en-la-prensa-espanola/"
+- year: '2021'
+  title: "600 formas de mirar una pandemia"
+  source: "elDiario.es"
+  url: "https://www.eldiario.es/opinion/zona-critica/600-formas-mirar-pandemia_129_7378281.html"
+- year: '2021'
+  title: "¿Para qué sirven las lenguas?"
+  source: "elDiario.es"
+  url: "https://www.eldiario.es/opinion/zona-critica/sirven-lenguas_129_7283273.html"
+  home: true
+- year: '2021'
+  title: "Réquiem por un ‘cuyo’"
+  source: "elDiario.es"
+  url: "https://www.eldiario.es/opinion/zona-critica/requiem-cuyo_129_7192895.html"
+- year: '2021'
+  title: "Las Humanidades según Vesalio"
+  source: "Observatorio de Humanidades y Tecnología, UNED"
+  url: "https://blogs.uned.es/oht/wp-content/uploads/sites/241/2020/10/Observatorio_Humanidades_Tecnologia_N0.pdf"
+- year: '2020'
+  title: "Instrucciones para hacer una pregunta trampa"
+  source: "elDiario.es"
+  url: "https://www.eldiario.es/opinion/zona-critica/instrucciones-pregunta-trampa_129_6484539.html"
+- year: '2020'
+  title: "Hamburguesa de espinacas, leche de soja"
+  source: "elDiario.es"
+  url: "https://www.eldiario.es/opinion/zona-critica/hamburguesa-espinacas-leche-soja_129_6394604.html"
+- year: '2020'
+  title: "La belleza de decir “los Rolling”"
+  source: "elDiario.es"
+  url: "https://www.eldiario.es/opinion/zona-critica/belleza-decir-rolling_129_6283784.html"
+- year: '2020'
+  title: "Sobre la ortografía"
+  source: "elDiario.es"
+  url: "https://www.eldiario.es/opinion/zona-critica/ortografia_129_6217681.html"
+- year: '2020'
+  title: "Un cerdo a la izquierda"
+  source: "elDiario.es"
+  url: "https://www.eldiario.es/opinion/zona-critica/cerdo-izquierda_129_6178302.html"
+- year: '2020'
+  title: "Entrevista a Noam Chomsky"
+  source: "Archiletras"
+  url: "https://www.archiletras.com/actualidad/noam-chomsky-el-objetivo-en-ciencia-es-descubrir-la-teoria-mas-simple-para-el-dominio-en-cuestion/"
+- year: '2020'
+  title: "¿El covid o la covid?"
+  source: "elDiario.es"
+  url: "https://www.eldiario.es/opinion/zona-critica/covid-covid_129_6118987.html"
+  home: true
+  note: "Selected for Catalonia's university entrance exams (2021)"
+  note_es: "Seleccionado para la PAU de Cataluña (2021)"
+- year: '2020'
+  title: "Palabras monógamas"
+  source: "elDiario.es"
+  url: "https://www.eldiario.es/opinion/zona-critica/palabras-monogamas_129_6056584.html"
+- year: '2020'
+  title: "Entrevista a Gretchen McCulloch"
+  source: "Archiletras"
+  url: "https://www.archiletras.com/actualidad/gretchen-mcculloch/"
+- year: '2020'
+  title: "La irresistible agramaticalidad del teclado predictivo"
+  source: "Archiletras"
+  url: "https://www.archiletras.com/firma/agramaticalidad-del-teclado-predictivo/"
+- year: '2019'
+  title: "La falacia etimológica"
+  source: "Archiletras"
+  url: "https://www.archiletras.com/firma/la-falacia-etimologica/"
+- year: '2019'
+  title: "Siete mitos sobre la lengua que la lingüística desmiente"
+  source: "Archiletras"
+  url: "https://www.archiletras.com/firma/mitos-sobre-lengua/"
+- year: '2019'
+  title: "‘Marrona’ y los adjetivos ‘wannabe’"
+  source: "elDiario.es"
+  url: "https://www.eldiario.es/opinion/zona-critica/marrona-adjetivos-wannabe_129_1676485.html"
+- year: '2018'
+  title: "Baia baia. La irreverencia ortográfica del meme"
+  source: "elDiario.es"
+  url: "https://www.eldiario.es/opinion/zona-critica/baia-baia-irreverencia-ortografica-meme_129_1812800.html"
+- year: '2018'
+  title: "De ser un grammar nazi también se sale"
+  source: "Archiletras"
+  url: "https://www.archiletras.com/firma/grammar-nazi-se-sale/"
+  home: true
+- year: '2018'
+  title: "‘Preveyó’ y los cantos de sirena"
+  source: "elDiario.es"
+  url: "https://www.eldiario.es/opinion/zona-critica/preveyo-cantos-sirena_129_1988633.html"
+- year: '2018'
+  title: "Más allá de la economía del lenguaje"
+  source: "elDiario.es"
+  url: "https://www.eldiario.es/opinion/zona-critica/alla-economia-lenguaje_129_2019252.html"
+- year: '2018'
+  title: "Las trabajadoras y la cooperación"
+  source: "elDiario.es"
+  url: "https://www.eldiario.es/opinion/zona-critica/trabajadoras-cooperacion_129_2055070.html"
+- year: '2018'
+  title: "James Rhodes, ‘ancabuela’ y la mirada extraterrestre"
+  source: "elDiario.es"
+  url: "https://www.eldiario.es/opinion/zona-critica/james-rhodes-ancabuela-mirada-extraterrestre_129_2096421.html"
+- year: '2018'
+  title: "‘Aprovechategui’ y el arte del insulto"
+  source: "elDiario.es"
+  url: "https://www.eldiario.es/opinion/zona-critica/aprovechategui-arte-insulto_129_2118555.html"
+- year: '2018'
+  title: "Palabras de ida y vuelta: ‘sororidad’"
+  source: "elDiario.es"
+  url: "https://www.eldiario.es/opinion/zona-critica/palabras-ida-vuelta-sororidad_129_2193516.html"
+- year: '2018'
+  title: "La RAE y el lujo de definir"
+  source: "elDiario.es"
+  url: "https://www.eldiario.es/opinion/zona-critica/rae-lujo-definir_129_2225819.html"
+- year: '2018'
+  title: "‘Viejoven’, ‘juernes’, ‘trabacaciones’. La plaga de las palabras siamesas"
+  source: "elDiario.es"
+  url: "https://www.eldiario.es/opinion/zona-critica/viejoven-juernes-trabacaciones-palabras-siamesas_129_2251611.html"
+- year: '2018'
+  title: "Sobre las “portavozas”"
+  source: "elDiario.es"
+  url: "https://www.eldiario.es/opinion/zona-critica/portavozas-femenino-improbable_129_2800624.html"
+- year: '2018'
+  title: "Ultras, sí. Pero ¿ultra qué?"
+  source: "elDiario.es"
+  url: "https://www.eldiario.es/opinion/zona-critica/ultras-ultra_129_2828068.html"
+- year: '2018'
+  title: "El extraño caso de las décadas sin nombre"
+  source: "elDiario.es"
+  url: "https://www.eldiario.es/opinion/zona-critica/extrano-caso-decadas-nombre_129_2952399.html"
+- year: '2017'
+  title: "Nadie hablará de nosotras cuando nos eliminen del diccionario"
+  source: "elDiario.es"
+  url: "https://www.eldiario.es/opinion/zona-critica/nadie-hablara-eliminen-diccionario_129_2982985.html"
+  home: true
+- year: '2017'
+  title: "“Andó” y el doloroso camino a la regularidad"
+  source: "elDiario.es"
+  url: "https://www.eldiario.es/opinion/zona-critica/ando-doloroso-camino-regularidad_129_3022593.html"
+- year: '2017'
+  title: "De qué hablamos cuando hablamos de ‘consentir’"
+  source: "elDiario.es"
+  url: "https://www.eldiario.es/opinion/zona-critica/hablamos-consentir_129_3049368.html"
+- year: '2017'
+  title: "Las lenguas como castigo"
+  source: "elDiario.es"
+  url: "https://www.eldiario.es/opinion/zona-critica/lenguas-castigo_129_3081753.html"
+- year: '2017'
+  title: "Metáforas peligrosas: el cáncer como lucha"
+  source: "elDiario.es"
+  url: "https://www.eldiario.es/opinion/zona-critica/metaforas-peligrosas-cancer-lucha_129_3108779.html"
+  home: true
+  note: "Premio Nacional de Periodismo Miguel Delibes"
+  note_es: "Premio Nacional de Periodismo Miguel Delibes"
+- year: '2017'
+  title: "‘Piolines’: el nacimiento de una palabra"
+  source: "elDiario.es"
+  url: "https://www.eldiario.es/opinion/zona-critica/piolines-nacimiento-palabra_129_3138250.html"
+- year: '2017'
+  title: "‘Apología’ y las malas compañías"
+  source: "elDiario.es"
+  url: "https://www.eldiario.es/opinion/zona-critica/apologia-malas-companias_129_3181229.html"
+- year: '2017'
+  title: "El poder delator de las comillas españolas"
+  source: "elDiario.es"
+  url: "https://www.eldiario.es/opinion/zona-critica/poder-delator-comillas-espanolas_129_3209447.html"
+- year: '2017'
+  title: "Madrid, campos de fútbol y otras formas de medir el mundo"
+  source: "elDiario.es"
+  url: "https://www.eldiario.es/opinion/zona-critica/madrid-campos-futbol-formas-medir_129_3254290.html"
+- year: '2017'
+  title: "“Iros”: el bueno, el feo y el malo"
+  source: "elDiario.es"
+  url: "https://www.eldiario.es/opinion/zona-critica/iros-bueno-feo-malo_129_3270024.html"
+- year: '2017'
+  title: "‘Invent’ y el arte de contar mentiras"
+  source: "elDiario.es"
+  url: "https://www.eldiario.es/opinion/zona-critica/invent-arte-contar-mentiras_129_3285949.html"
+- year: '2017'
+  title: "Todas, tod@s, todxs, todes: historia de la disidencia gramatical"
+  source: "elDiario.es"
+  url: "https://www.eldiario.es/opinion/zona-critica/todas-todes-historia-disidencia-gramatical_129_3307468.html"
+- year: '2017'
+  title: "Elogio de ‘la calor’"
+  source: "elDiario.es"
+  url: "https://www.eldiario.es/opinion/zona-critica/elogio-calor_129_3323157.html"
+- year: '2017'
+  title: "Dejad de pedirle a la RAE que elimine palabras"
+  source: "elDiario.es"
+  url: "https://www.eldiario.es/opinion/zona-critica/dejad-pedirle-rae-elimine-palabras_129_3381428.html"
+- year: '2017'
+  title: "Comas: el infierno de la puntuación"
+  source: "elDiario.es"
+  url: "https://www.eldiario.es/opinion/zona-critica/comas-infierno-puntuacion_129_3406798.html"
+- year: '2017'
+  title: "Cuando “literalmente” ya no es literal"
+  source: "elDiario.es"
+  url: "https://www.eldiario.es/opinion/zona-critica/literalmente-literal_129_3465172.html"
+- year: '2017'
+  title: "Teoría marica o el insulto como bandera"
+  source: "elDiario.es"
+  url: "https://www.eldiario.es/opinion/zona-critica/teoria-marica-insulto-bandera_129_3500224.html"
+- year: '2017'
+  title: "El mito de las palabras que no están en la RAE"
+  source: "elDiario.es"
+  url: "https://www.eldiario.es/opinion/zona-critica/mito-palabras-rae-diccionario-drae_129_3529181.html"
+- year: '2017'
+  title: "No hablarás con acento andaluz en el telediario de las 9"
+  source: "elDiario.es"
+  url: "https://www.eldiario.es/opinion/zona-critica/hablaras-acento-andaluz-telediario_129_3555591.html"
+- year: '2017'
+  title: "Señoría, no le entiendo"
+  source: "elDiario.es"
+  url: "https://www.eldiario.es/opinion/zona-critica/senoria-entiendo-lenguaje-judicial_129_3567811.html"
+- year: '2017'
+  title: "Hechos alternativos: el peligroso arte de construir realidades con palabras"
+  source: "elDiario.es"
+  url: "https://www.eldiario.es/opinion/zona-critica/hechos-alternativos-peligroso-construir-realidades_129_3607633.html"
+- year: '2017'
+  title: "“Solo” y la tilde de la nostalgia"
+  source: "elDiario.es"
+  url: "https://www.eldiario.es/opinion/zona-critica/solo-tilde-nostalgia_129_3640948.html"
+  home: true

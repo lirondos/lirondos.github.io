@@ -1,0 +1,10 @@
+{{- $talks := sort hugo.Data.talks "date" "desc" -}}
+{{- $years := slice -}}
+{{- range $talks }}{{ $y := substr .date 0 4 }}{{ if not (in $years $y) }}{{ $years = $years | append $y }}{{ end }}{{ end -}}
+{{- range $years }}
+{{- $y := . }}
+<h2 class="year">{{ $y }}</h2>
+<ul class="list">
+  {{- range $talks }}{{ if eq (substr .date 0 4) $y }}{{ partial "talk.html" (dict "t" . "full" true) }}{{ end }}{{ end }}
+</ul>
+{{- end }}

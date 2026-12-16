@@ -1,0 +1,5 @@
+{{- $t := .t -}}
+<li class="row" id="{{ $t.id }}">
+  <span class="m">{{ time.Format "2006-01" $t.date }}</span>
+  <span class="body">{{ partial "t.html" (dict "d" $t "k" "title") }} <span class="muted">· {{ partial "t.html" (dict "d" $t "k" "event") }}{{ if .full }}{{ with $t.location }}{{ if ne . "Online" }}, {{ . }}{{ end }}{{ end }}{{ end }}</span>{{ range $t.links }} · <a class="a" href="{{ .url }}" style="font-size:14px">{{ T (printf "link_%s" .label) }}</a>{{ end }}</span>
+</li>

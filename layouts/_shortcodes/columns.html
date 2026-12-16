@@ -1,0 +1,7 @@
+{{- $prev := "" -}}
+<ul class="list" style="gap:8px;margin:0 0 16px">
+  {{- range hugo.Data.columns }}
+  {{ partial "column.html" (dict "c" . "hideYear" (eq .year $prev)) }}
+  {{- $prev = .year }}
+  {{- end }}
+</ul>

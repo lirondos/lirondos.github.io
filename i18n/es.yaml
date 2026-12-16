@@ -1,0 +1,49 @@
+# Textos de la interfaz para la web en español.
+nav_bio: Bio
+nav_publications: Publicaciones
+nav_projects: Proyectos
+nav_teaching: Docencia
+nav_writing: Divulgación
+nav_talks: Charlas
+nav_experience: Trayectoria
+nav_awards: Premios
+nav_cv: CV
+cv_title: CV (PDF)
+switch_dark: Cambiar a modo oscuro
+switch_light: Cambiar a modo claro
+language_switch: Idioma
+skip: Ir al contenido
+
+selected_publications: Publicaciones seleccionadas
+all_publications: Todas las publicaciones →
+google_scholar: Google Scholar
+projects: Proyectos
+all_projects: Todos los proyectos →
+teaching: Docencia
+students_title: Estudiantes.
+writing: Divulgación
+writing_summary: "He publicado más de 70 columnas sobre lengua en elDiario.es. También escribo en la revista Archiletras, de cuyo consejo editorial formo parte. Actualmente participo en la organización de la olimpiada lingüística madrileña y nacional."
+all_columns: Todas las columnas y artículos →
+selected_columns: "Selección de trabajos periodísticos"
+selected_talks: Selección de charlas y medios
+all_talks: Todas las charlas y apariciones en medios →
+talks: Charlas y medios
+experience: Trayectoria
+awards: Premios y becas
+publications: Publicaciones
+back_home: ← Volver al inicio
+copy: Copiar
+copied: Copiado
+abstract: Resumen
+updated: Última actualización
+
+link_pdf: PDF
+link_code: Código
+link_data: Datos
+link_slides: Diapositivas
+link_poster: Póster
+link_video: Vídeo
+link_audio: Audio
+link_article: Artículo
+link_text: Texto
+link_link: Enlace

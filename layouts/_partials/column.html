@@ -1,0 +1,2 @@
+{{- $c := .c | default . -}}
+<li class="row"><span class="m">{{ if not .hideYear }}{{ $c.year }}{{ end }}</span><span class="body">{{ if $c.url }}<a class="a" href="{{ $c.url }}">{{ $c.title }}</a>{{ else }}{{ $c.title }}{{ end }} <span class="muted">· {{ $c.source }}</span>{{ with partial "t.html" (dict "d" $c "k" "note") }} <span class="muted" style="font-size:14px">— {{ . }}</span>{{ end }}</span></li>

@@ -1,0 +1,49 @@
+# Interface text for the English site.
+nav_bio: Bio
+nav_publications: Publications
+nav_projects: Projects
+nav_teaching: Teaching
+nav_writing: Writing
+nav_talks: Talks
+nav_experience: Experience
+nav_awards: Awards
+nav_cv: CV
+cv_title: CV (PDF)
+switch_dark: Switch to dark mode
+switch_light: Switch to light mode
+language_switch: Language
+skip: Skip to content
+
+selected_publications: Selected publications
+all_publications: All publications →
+google_scholar: Google Scholar
+projects: Projects
+all_projects: All projects →
+teaching: Teaching
+students_title: Students.
+writing: Writing & outreach
+writing_summary: "I have published more than 70 columns on language in elDiario.es since 2017, and I write for and sit on the editorial board of the magazine Archiletras. I currently help organize the Madrid and Spanish linguistics olympiads."
+all_columns: All columns and articles →
+selected_columns: "Selected journalism work"
+selected_talks: Selected talks and media
+all_talks: All talks and media appearances →
+talks: Talks and media
+experience: Experience & education
+awards: Honors & awards
+publications: Publications
+back_home: ← Back to home
+copy: Copy
+copied: Copied
+abstract: Abstract
+updated: Last updated
+
+link_pdf: PDF
+link_code: Code
+link_data: Data
+link_slides: Slides
+link_poster: Poster
+link_video: Video
+link_audio: Audio
+link_article: Article
+link_text: Text
+link_link: Link

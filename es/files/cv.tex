@@ -1,0 +1,708 @@
+%------------------------------------
+% Dario Taraborelli
+% Typesetting your academic CV in LaTeX
+%
+% URL: http://nitens.org/taraborelli/cvtex
+% DISCLAIMER: This template is provided for free and without any guarantee 
+% that it will correctly compile on your system if you have a non-standard  
+% configuration.
+% Some rights reserved: http://creativecommons.org/licenses/by-sa/3.0/
+%------------------------------------
+
+%!TEX TS-program = xelatex
+%!TEX encoding = UTF-8 Unicode
+
+\documentclass[10pt, a4paper]{article}
+\usepackage{fontspec} 
+% DOCUMENT LAYOUT
+\usepackage{geometry} 
+\geometry{a4paper, textwidth=5.5in, textheight=9.3in, footskip=0.45in, marginparsep=7pt, marginparwidth=.6in}
+\setlength\parindent{0in}
+
+% FONTS
+\usepackage[usenames,dvipsnames]{xcolor}
+\usepackage{xunicode}
+\usepackage{xltxtra}
+\defaultfontfeatures{Mapping=tex-text}
+%\setromanfont [Ligatures={Common}, Numbers={OldStyle}, Variant=01]{Linux Libertine O}
+%\setmonofont[Scale=0.8]{Monaco}
+%%% modified by Karol Kozioł for ShareLaTeX use
+\setmainfont[
+  Ligatures={Common}, Numbers={OldStyle}, Variant=01,
+  BoldFont=LinLibertine_RB.otf,
+  ItalicFont=LinLibertine_RI.otf,
+  BoldItalicFont=LinLibertine_RBI.otf
+]{LinLibertine_R.otf}
+\setmonofont[Scale=0.8]{DejaVuSansMono.ttf}
+
+% ---- CUSTOM COMMANDS
+
+\chardef\&="E050
+\newcommand{\html}[1]{\href{#1}{\footnotesize\textsc{[html]}}}
+\newcommand{\pdf}[1]{\href{#1}{\scriptsize\textsc{[pdf]}}}
+\newcommand{\doi}[1]{\href{#1}{\scriptsize\textsc{[doi]}}}
+% ---- MARGIN YEARS
+\usepackage{marginnote}
+\newcommand{\amper{}}{\chardef\amper="E0BD }
+\usepackage{needspace}\newcommand{\years}[1]{\ifvmode\needspace{4\baselineskip}\fi\marginnote{\footnotesize\color{black!70}#1}}
+\renewcommand*{\raggedleftmarginnote}{}
+\setlength{\marginparsep}{7pt}
+\reversemarginpar
+
+\makeatletter
+
+
+% HEADINGS
+\usepackage{scrextend}
+\usepackage{sectsty} 
+\usepackage[normalem]{ulem} 
+
+\usepackage{fontawesome5}
+\usepackage{xcolor}
+\definecolor{mygray}{gray}{0.35}
+\definecolor{qualgray}{gray}{0.42}
+\newcommand{\quality}[1]{{\footnotesize\color{qualgray}#1}}
+
+
+
+
+
+
+
+\sectionfont{\mdseries\upshape\Large}
+\subsectionfont{\mdseries\scshape\normalsize} 
+\subsubsectionfont{\mdseries\upshape\large} 
+
+% PDF SETUP
+% ---- FILL IN HERE THE DOC TITLE AND AUTHOR
+\usepackage[%dvipdfm, 
+bookmarks, colorlinks, breaklinks, 
+ % ---- FILL IN HERE THE TITLE AND AUTHOR
+	pdftitle={Elena Álvarez Mellado – Curriculum vitae},
+	pdfauthor={Elena Álvarez Mellado},
+	pdfproducer={http://nitens.org/taraborelli/cvtex}
+]{hyperref} 
+\definecolor{linknavy}{HTML}{24599B}
+\hypersetup{linkcolor=linknavy,citecolor=linknavy,filecolor=linknavy,urlcolor=linknavy} 
+
+\usepackage{setspace}  %set line spacing 
+\usepackage{enumitem} %format spacing and seperation for items: see below - also use ``setenumerate, setlist, setdescription
+\usepackage[bottom]{footmisc}
+
+\setitemize{noitemsep,topsep=0pt,parsep=0pt,partopsep=0pt} %remove big spaces in itemized lists
+\usepackage[compact]{titlesec} %makes the spacing around sections compact
+\titleformat{\section}{\large\scshape\addfontfeature{LetterSpace=4}}{}{0pt}{}[\vspace{2pt}{\color{black!55}\titlerule[0.4pt]}]
+\titlespacing*{\section}{0pt}{13pt}{7pt}
+\titleformat{\subsection}{\normalsize\itshape}{}{0pt}{}
+\titlespacing*{\subsection}{0pt}{9pt}{4pt}
+% Lists: en-dash bullets, tight spacing
+\setlist[itemize]{label=\textendash, leftmargin=1.3em, noitemsep, topsep=1pt, parsep=0pt, partopsep=0pt}
+% Footer
+\usepackage{fancyhdr}
+\pagestyle{fancy}
+\fancyhf{}
+\renewcommand{\headrulewidth}{0pt}
+\cfoot{\footnotesize\color{black!55}\addfontfeature{LetterSpace=2}\textsc{Elena Álvarez Mellado} \textperiodcentered{} Curriculum vitae \textperiodcentered{} December 2026 \textperiodcentered{} \thepage}
+
+%\addtolength{\topmargin}{-.5in}
+%\addtolength{\textheight}{1.00in}
+% DOCUMENT
+\begin{document}
+
+
+\iffalse
+{\Huge Elena \'Alvarez Mellado}\\\\
+\faEnvelopeO \hspace{3pt} \normalfont \href{mailto:ealvarezmellado@gmail.com}{elena.alvarezm@uam.es}\\
+\faLaptop \hspace{3pt} \href{https://lirondos.github.io/}{lirondos.github.io} \\
+\fi
+
+{\LARGE\scshape\addfontfeature{LetterSpace=6}Elena \'Alvarez Mellado}\\[8pt]
+\begin{minipage}[ht]{3.8in}
+\scshape Departamento de Lingüística General\\  %(the ~ adds spaces between letters and numbers and keep those characters together so they dont overflow onto another line)
+\scshape Universidad Autónoma de Madrid (UAM)\\
+\normalfont Facultad de Filosofía y Letras, Módulo IV bis, Despacho 301 \\ c/ Francisco Tomás y Valiente, 1, 28049 Madrid\\ % this is the address for the McDonald Building (for )
+
+\end{minipage}
+\begin{minipage}[ht]{2.5in}
+\color{mygray} \faEnvelope \hspace{3pt} \normalfont \href{mailto:elena.alvarezm@uam.es}{elena.alvarezm@uam.es}\\ % email
+\color{mygray} \faLaptop \hspace{1pt} \href{https://lirondos.github.io/}{lirondos.github.io} \\ % personal website
+\color{mygray}\faTwitter  \hspace{3pt}\href{http://www.twitter.com/lirondos/}{@lirondos}\\ % LinkedIn
+\color{mygray} \faGithub \hspace{3pt} \href{http://www.github.com/lirondos}{github.com/lirondos} \\% git
+\color{mygray} \faGraduationCap \hspace{1pt} \href{https://scholar.google.com/citations?user=40bjL_QAAAAJ&hl=es}{Google Scholar} \\% git
+\color{mygray} \faOrcid \hspace{2pt} \href{https://orcid.org/0000-0001-5952-6902
+}{0000-0001-5952-6902} \\% orcidg
+\color{mygray}\faLinkedin  \hspace{4pt}\href{http://www.linkedin.com/in/elenaalvarezmellado/}{linkedin.com/in/elenaalvarezmellado/}\\ % LinkedIn
+\end{minipage}
+
+%\vfill
+%%\hrule
+%\section*{Current position}
+%\emph{Emeritus Professor}, Institute for Advanced Study, Princeton
+%%\hrule
+\section*{Research interests}
+Computational linguistics • Natural language processing • Lexical borrowing • Code-switching • Neology •  Annotation and evaluation of sequence labeling 
+
+\vspace{4pt}
+\needspace{8\baselineskip}
+\section*{Education}
+\noindent
+\years{\small{2025}}\textit{PhD in Intelligent Systems}, Universidad Nacional de Educación a Distancia (UNED)\\ 
+%PhD student at the NLP\&IR group at UNED School of Computer Science. \\
+Dissertation: {\href{https://portalcientifico.uned.es/documentos/68a8b0c9237f3e020040abef}{\textit{Lexical borrowing detection as a sequence labeling task. Data, modeling and evaluation methods for
+anglicism retrieval in Spanish}}}. (Grade: Sobresaliente cum laude)\\ Advisors: Julio Gonzalo, Constantine Lignos.\\
+Outstanding Doctoral Dissertation Award (Premio Extraordinario de Doctorado), awarded 2026.
+
+\medskip
+\years{\small{2020}}\textit{Master of Science in Computational Linguistics}, Brandeis University (GPA: 3.9/4)\\Master's thesis: \href{https://bir.brandeis.edu/handle/10192/37532}{\textit{An Extractor of Anglicisms in Spanish Newswire}}. Supervisor: Constantine Lignos.
+
+\medskip
+
+\years{\small{2010}}\textit{BA in Linguistics}, Universidad Complutense de Madrid \\
+Final project: \href{https://lirondos.github.io/publication/azrael/}{\textit{AZRAEL. A-Z Reconocedor Automático de Español}}. 
+Supervisor: Eduardo Basterrechea.
+\needspace{8\baselineskip}
+\section*{Research and professional experience}
+\begin{samepage}
+\years{\small{2026--}}{Assistant Professor (Profesora ayudante doctora)}, 
+\href {https://www.uam.es/fyl/facultad/departamentos/linguistica-general-lenguas-modernas-logica-y-filosofia-de-la-ciencia-teoria-de-la-literatura/listado-pdi}{\textit{Department of Linguistics, UAM}}
+\end{samepage}\par\penalty0\relax
+\medskip
+
+\begin{samepage}
+\years{\small{2025--2026}}{Postdoctoral researcher}, 
+\href {http://nlp.uned.es/}{\textit{Natural Language Processing research group, UNED}}
+\end{samepage}\par\penalty0\relax
+\medskip
+
+\begin{samepage}
+\years{\small{2021--2025}}Predoctoral researcher, 
+\href {http://nlp.uned.es/}{\textit{Natural Language Processing research group, UNED}}\\
+{\small Supervised by Julio Gonzalo}
+\end{samepage}\par\penalty0\relax
+\medskip
+
+\begin{samepage}
+\years{\small{2020--2021}}Research programmer, 
+\href {https://www.isi.edu/}{\textit{Information Sciences Institute, University of Southern California}} \\
+{\small Supervised by Liz Boschee and Marjorie Freedman}
+\end{samepage}\par\penalty0\relax
+\medskip
+
+\begin{samepage}
+\years{\small{2019}}Data analyst, 
+\href {https://www.mcleanhospital.org/profile/mei-hua-hall}{\textit{McLean Hospital, Harvard Medical School}} \\
+{\small Supervised by Mei-Hua Hall and James Pustejovsky}
+\end{samepage}\par\penalty0\relax
+\medskip
+
+\begin{samepage}
+\years{\small{2017--2018}}Research staff, 
+\href {http://linhd.uned.es/}{\textit{Digital Humanities Lab, UNED}}\\
+{\small Supervised by Elena González-Blanco and Salvador Ros}
+\end{samepage}\par\penalty0\relax
+\medskip
+
+\begin{samepage}
+\years{\small{2014--2016}}Project lead, 
+\href {http://fundeu.es/}{\textit{Fundación del Español Urgente (Fundéu)}}
+\end{samepage}\par\penalty0\relax
+\medskip
+
+\begin{samepage}
+\years{\small{2010--2016}}Linguistic analyst, 
+\href {http://molinodeideas.es/}{\textit{Molino de Ideas}}
+\end{samepage}\par\penalty0\relax
+\needspace{8\baselineskip}
+\section*{Publications}
+\subsection*{Conference papers}
+\noindent
+\years{\small{2027}}\textbf{Elena Álvarez Mellado}. Automatic Identification of Lexical Borrowings in NLP. A Survey. To appear in \emph{Proceedings of the Conference of the European Chapter of the Association for Computational Linguistics (EACL 2027)} (peer-reviewed). Athens, Greece. \href{http://lirondos.github.io/files/eacl2027.pdf}{[pdf]}\\
+\quality{Quality: GGS Rating: A.}\\[3pt]
+\years{\small{2026}}Marina Mayor-Rocher, Gonzalo Martínez, \textbf{Elena Álvarez Mellado}, Nina Melero, Pedro Reviriego. Evaluating LLMs or Evaluating ``to'' LLMs? LLMs and Differential Object Marking in Spanish. \emph{42nd International Conference of the Spanish Society for Natural Language Processing. Posters, Projects and System Demonstrations Session (SEPLN-PPD 2026)} (peer-reviewed). León, Spain. \href{https://ceur-ws.org/Vol-4301/Poster6.pdf}{[pdf]}\\
+\years{\small{2026}}\textbf{Elena Álvarez Mellado}, Julio Gonzalo. Towards a Diagnostic and Predictive Evaluation Methodology for Sequence Labeling Tasks. \emph{Proceedings of the Fifteenth Language Resources and Evaluation Conference (LREC 2026)}, pp. 5938--5959 (peer-reviewed). Palma, Spain. \href{https://doi.org/10.63317/3f4yxedpym6a}{[DOI]}\\
+\quality{Quality: GGS Rating: B.}\\[3pt]
+\years{\small{2025}}Enrique Amigó, \textbf{Elena Álvarez Mellado}, Julio Gonzalo, Jorge Carrillo-de-Albornoz. Evaluating Sequence Labeling on the basis of Information Theory. \emph{Proceedings of the 63rd Annual Meeting of the Association for Computational Linguistics (ACL 2025) (Volume 1: Long Papers)}, pp. 27849--27860 (peer-reviewed). Vienna, Austria. \href{https://doi.org/10.18653/v1/2025.acl-long.1351}{[DOI]}\\
+\quality{Quality: GGS Rating: A++.}\\[3pt]
+\years{\small{2025}}Sina Ahmadi, Micha David Hess, \textbf{Elena Álvarez Mellado}, Alessia Battisti,
+Cui Ding et al. ConLoan: A Contrastive Multilingual Dataset for Evaluating Loanwords. \emph{Proceedings of the 63rd Annual Meeting of the Association for Computational Linguistics (ACL 2025) (Volume 1: Long Papers)}, pp. 30070--30090 (peer-reviewed). Vienna, Austria. \href{https://doi.org/10.18653/v1/2025.acl-long.1453}{[DOI]}\\
+\quality{Quality: GGS Rating: A++.}\\[3pt]
+\years{\small{2024}}Andrew Rueda, \textbf{Elena Álvarez Mellado}, Constantine Lignos. CoNLL\#: Fine-grained Error Analysis and a Corrected Test Set for CoNLL-03 English. \emph{Proceedings of the 2024 Joint International Conference on Computational Linguistics, Language Resources and Evaluation (LREC-COLING 2024)} (peer-reviewed). Torino, Italy. \href{https://aclanthology.org/2024.lrec-main.330/}{[link]} \\
+\quality{Quality: GGS Rating: A.}\\[3pt]
+\years{\small{2022}}\textbf{Elena Álvarez Mellado}, Constantine Lignos. Detecting Unassimilated Borrowings in Spanish:
+An Annotated Corpus and Approaches to Modeling. \emph{Proceedings of the 60th Annual Meeting of the Association for Computational Linguistics (ACL 2022)} (peer-reviewed). Dublin, Ireland. \href{http://dx.doi.org/10.18653/v1/2022.acl-long.268}{[DOI]} \\
+\quality{Quality: GGS Rating: A++.}\\[3pt]
+\years{\small{2022}}\textbf{Elena Álvarez Mellado}, Constantine Lignos. Borrowing or Codeswitching? Annotating for Finer-Grained Distinctions in Language Mixing. \emph{Proceedings of the 13th Language Resources and Evaluation Conference (LREC 2022)} (peer-reviewed). Marseille, France. \href{http://www.lrec-conf.org/proceedings/lrec2022/pdf/2022.lrec-1.342.pdf}{[pdf]}\\
+\quality{Quality: GGS Rating: B.}\\[3pt]
+\years{\small{2021}}\textbf{Elena Álvarez Mellado}. Extracting English Lexical Borrowings from Spanish Newswire. \emph{Proceedings of the Society for Computation in Linguistics 4 (SCiL)} (peer-reviewed). \href{https://aclanthology.org/2021.scil-1.40/}{[link]}\\
+\years{\small{2020}}\textbf{Elena Álvarez Mellado}. Two models for Named Entity Recognition in Spanish. \emph{Proceedings of the Iberian Languages Evaluation Forum (IberLEF 2020)} (peer-reviewed). \href{http://ceur-ws.org/Vol-2664/capitel_paper5.pdf}{[pdf]}
+
+
+\years{\small{2020}}\textbf{Elena Álvarez Mellado}. A corpus of Spanish political speeches from 1937 to 2019. \emph{Proceedings of the 12th Language Resources and Evaluation Conference (LREC 2020)} (peer-reviewed). Marseille, France. ISBN: 979-10-95546-34-4. \href{https://aclanthology.org/2020.lrec-1.116/}{[link]}\\
+\quality{Quality: GGS Rating: B.}
+
+
+\years{\small{2020}}\textbf{Elena Álvarez Mellado}. An Annotated Corpus of Emerging Anglicisms in {S}panish Newspaper Headlines. \emph{Proceedings of the 4th Workshop on Computational Approaches to Code Switching} (peer-reviewed), at \textit{LREC 2020}. Marseille, France. ISBN: 979-10-95546-66-5. \href{https://www.aclweb.org/anthology/2020.calcs-1.1}{[link]}\\
+\quality{Quality: GGS Rating: B (LREC 2020).}
+
+
+
+\years{\small{2019}}\textbf{Elena Álvarez Mellado}, Eben Holderness, Nicholas Miller, Fyonn Dhang, Philip Cawkwell, Kirsten Bolton, James Pustejovsky, Mei-Hua Hall. Assessing the Efficacy of Clinical Sentiment Analysis and Topic Extraction in Psychiatric Readmission Risk Prediction. \emph{Proceedings of the 10th International Workshop on Health Text Mining and Information Analysis} (peer-reviewed), co-located with \textit{EMNLP 2019}. Hong Kong, China. ISBN 978-1-950737-77-2. \href{https://www.aclweb.org/anthology/D19-6211/}{[link]}\\
+\quality{Quality: GGS Rating: A+ (EMNLP 2019).}
+
+
+\years{\small{2017}}\textbf{Elena Álvarez Mellado}, Leticia Martín-Fuertes Moreno. Aracne: estudio de la variación lingüística en la prensa española entre 1914 y 2014. In \emph{III Congreso de la Sociedad Internacional de Humanidades Digitales Hispánicas} (peer-reviewed). Málaga, Spain. ISBN: 978-84-697-5692-8. \href{http://doi.org/10.5281/zenodo.2581090}{[DOI]}
+
+
+\subsection*{Journal articles}
+\noindent
+\years{\small{2026}}\textbf{Elena {\'A}lvarez Mellado}. La detección de préstamos léxicos como un problema de etiquetado de secuencias: datos, modelos y métodos de evaluación para la recuperación de anglicismos en castellano. \emph{Procesamiento del Lenguaje Natural, 76}, pp. 315--318 (PhD thesis summary). ISSN: 1135-5948. \href{http://journal.sepln.org/sepln/ojs/ojs/index.php/pln/article/view/6849}{[link]}
+
+\years{\small{2025}}\textbf{Elena {\'A}lvarez Mellado}, Jordi Porta Zamorano, Constantine Lignos, Julio Gonzalo Arroyo. 
+Overview of ADoBo at IberLEF 2025: Automatic
+Detection of Anglicisms in Spanish. 
+\emph{Procesamiento del Lenguaje Natural, 75}. ISSN: 1989-7553. \href{http://journal.sepln.org/sepln/ojs/ojs/index.php/pln/article/view/6760/4132}{[link]} \\
+\quality{Quality: SJR: Q1 (Language and Linguistics); FECYT: Q1 (Seal of Excellence) (Linguistics). JCR Impact Factor: 1.3. JCR: Q2 (Linguistics), Q4 (Computer Science). Dialnet Metrics: C1 (Linguistics). Indexed in \href{http://dice.cindoc.csic.es/revista.php?rev=1135-5948}{DICE} and \href{https://www.latindex.org/latindex/ficha?folio=28883}{Latindex}.}
+
+\years{\small{2024}}\textbf{Elena {\'A}lvarez Mellado}, Julio Gonzalo Arroyo. 
+Characterizing Spans for Sequence Labeling: A
+Case on Anglicism Detection. 
+\emph{Procesamiento del Lenguaje Natural, 73}. ISSN: 1135-5948. \href{https://doi.org/10.26342/2024-73-17}{[DOI]}\\
+\quality{Quality: SJR: Q1 (Language and Linguistics); FECYT: Q1 (Seal of Excellence) (Linguistics). JCR Impact Factor: 1.3. JCR: Q2 (Linguistics), Q4 (Computer Science). Dialnet Metrics: C1 (Linguistics). Indexed in \href{http://dice.cindoc.csic.es/revista.php?rev=1135-5948}{DICE} and \href{https://www.latindex.org/latindex/ficha?folio=28883}{Latindex}.}
+
+\years{\small{2021}}\textbf{Elena {\'A}lvarez Mellado}, Luis Espinosa Anke, Julio Gonzalo Arroyo, Constantine Lignos, Jordi Porta Zamorano. 
+Overview of ADoBo 2021: Automatic Detection of Unassimilated Borrowings in the Spanish Press. \emph{Procesamiento del Lenguaje Natural, 67}. ISSN: 1135-5948. \href{http://journal.sepln.org/sepln/ojs/ojs/index.php/pln/article/view/6396}{[link]}\\
+\quality{Quality: SJR: Q2 (Language and Linguistics); FECYT: Q1 (Seal of Excellence) (Linguistics). Dialnet Metrics: C1 (Linguistics). Indexed in \href{http://dice.cindoc.csic.es/revista.php?rev=1135-5948}{DICE} and \href{https://www.latindex.org/latindex/ficha?folio=28883}{Latindex}.}
+
+
+\years{\small{2021}}\textbf{Elena {\'A}lvarez Mellado}, M. Luisa D{\'\i}ez Platas, Pablo Ruiz Fabo, Helena Berm{\'u}dez, Salvador Ros Mu{\~n}oz, Elena Gonz{\'a}lez-Blanco. TEI-friendly annotation scheme for medieval named entities. \emph{Language Resources and Evaluation}. Springer. ISSN: 1574-0218. \href{https://doi.org/10.1007/s10579-020-09516-2}{[DOI]}\\
+\quality{Quality: SJR: Q1 (Language and Linguistics). JCR Impact Factor: 1.835. JCR: Q3 (Computer Science).}
+
+\years{\small{2021}}María del Carmen Méndez Santos, \textbf{Elena {\'A}lvarez Mellado}. Origen y comportamiento del formante \textit{-exit} en español. \emph{Tonos Digital. Revista Electrónica de Estudios Filológicos}. Universidad de Murcia. ISSN: 1577-6921. \href{http://rua.ua.es/dspace/handle/10045/113560}{[link]}\\
+\quality{Quality: SJR: 0.12. SJR: Q3 (Language and Linguistics). Dialnet Metrics: C3 (Philology). Indexed in \href{http://dice.cindoc.csic.es/revista.php?rev=1577-6921}{DICE} and \href{https://www.latindex.org/latindex/ficha?folio=13306}{Latindex}.}
+
+\years{\small{2020}}M. Luisa D{\'\i}ez Platas, Salvador Ros Mu{\~n}oz, Elena Gonz{\'a}lez-Blanco, Pablo Ruiz Fabo, \textbf{Elena {\'A}lvarez Mellado}. Medieval Spanish (12th--15th centuries) Named Entity Recognition and attribute annotation system based on contextual information. \emph{Journal of the Association for Information Science and Technology}. ISSN: 2330-1643. \href{https://doi.org/10.1002/asi.24399}{[DOI]} \\
+\quality{Quality: JCR Impact Factor: 2.687. JCR: Q2 (Information Science \& Library Science). SJR: Q1 (Information Science \& Library Science).}
+
+\years{\small{2018}}\textbf{Elena Álvarez Mellado}, Leticia Martín-Fuertes Moreno. Aracne: estudio de la variación lingüística en la prensa española entre 1914 y 2014. \emph{Artnodes}, (22), Fundaci{\'o} per la Universitat Oberta de Catalunya. ISSN: 1695-5951. \href{http://doi.org/10.7238/a.v0i22.3209}{[DOI]}\\
+\quality{Quality: JCR Impact Factor: 0.66. JCR: Q2 (Humanities). SJR: 0.13. SJR: Q2 (Literature \& Literary Theory). Indexed in \href{http://dice.cindoc.csic.es/revista.php?rev=1695-5951}{DICE} and \href{https://www.latindex.org/latindex/ficha?folio=16819}{Latindex}.}
+
+
+\medskip
+\subsection*{Book chapters}
+\noindent
+\years{\small{2022}}\textbf{Elena Álvarez Mellado}, Aplicaciones tecnológicas de la Lingüística, in Marqueta, B., Lopez N., Arino A. (eds.), \textit{Avances de la Lingüística y su aplicación didáctica}, Ed. Akal.\\
+\quality{Scholarly Publishers Indicators: General (ICEE 442): rank 9 among Spanish publishers. Linguistics (ICEE 89): rank 6 among Spanish publishers.}
+\medskip
+
+\years{\small{2022}}\textbf{Elena Álvarez Mellado}, Aproximaciones cuantitativas al estudio del anglicismo, in Rodríguez, F. (ed.), \textit{Anglicismos en español contemporáneo: Una visión panorámica}, Ed. Peter Lang.\\
+\quality{Scholarly Publishers Indicators: General (ICEE 350): rank 7 among international publishers. Linguistics (ICEE 183): rank 3 among international publishers.}\\[3pt]
+\medskip
+
+\subsection*{Books}
+\noindent
+\years{\small{2016}}\textbf{Elena Álvarez Mellado}, Eduardo Basterrechea, \textit{Anatomía de la Lengua}, Larousse-Vox, ISBN 978-84-9974-216-8, 256 pages.
+
+\medskip
+\years{\small{2012}}\textbf{Elena Álvarez Mellado}, Daniel Ayuso de Santos, Eduardo Basterrechea, Elisa Borsari, José Calvo Tello, César José Gutiérrez, Miguel Ortega, Alejandro López de Pablos, Rubén Pérez Ramón, Luz Rello Sánchez, Aitor Ruiz. \textit{Aprende a conjugar el verbo en español}. Molino de Ideas. ISBN: 978-84-937706-1-7, 140 pages.
+
+\needspace{8\baselineskip}
+\section*{Open-source resources and software}
+\begin{samepage}
+\href {http://observatoriolazaro.es}{\textit{Observatorio Lázaro}}
+\begin{itemize}
+\item Observatory of anglicisms in the Spanish press. Every day, it monitors the news published by 22 Spanish media outlets and records the lexical borrowings that appear in them. Over 2 million anglicism occurrences recorded since 2020. 
+\item Project covered by \href{https://elpais.com/cultura/2020-10-20/20-anglicismos-nuevos-cada-dia.html}{\textit{El País}}, \href{https://cadenaser.com/audio/1600878657236/}{\textit{Cadena SER}}, \href{https://www.rtve.es/play/audios/un-idioma-sin-fronteras/idioma-sin-fronteras-observatorio-lazaro-elena-alvarez-mellado-27-11-21/6228080/}{\textit{RNE}}, \href{https://www.cope.es/programas/la-tarde/audios/tarde-02-11-2020-1500-1600-horas-20201102_1260921}{\textit{COPE}}, \href{https://www.ondacero.es/podcast/programas/julia-en-la-onda/mesa-redaccion/mesa-redaccion-548-manana-mejor-hora-hacer-amor_202010215f9062047ed1a8e31c7d8868.html}{\textit{Onda Cero}}.
+\item Awarded the \href {https://humanidadesdigitaleshispanicas.es/resolucion-convocatoria-de-la-ii-edicion-de-los-premios-hdh-2021/}{\textit{Premio  HDH 2021}}, the \href{https://www.youtube.com/watch?t=1721&v=HVjkibGCz_I&feature=youtu.be}{\textit{Premio  Archiletras de la Lengua de Investigación 2022}} and the \href{https://kilgarriff.co.uk/prize/2022-winner-elena-alvarez-mellado/}{\textit{Adam Kilgarriff Prize 2022}}.
+\end{itemize}
+\end{samepage}\par\penalty0\relax
+
+\medskip
+\begin{samepage}
+\href{https://pylazaro.readthedocs.io/}{\texttt{pylazaro}}
+\begin{itemize}
+\item Open-source Python library for identifying anglicisms in Spanish.
+\item Over 58,000 downloads.
+\end{itemize}
+\medskip
+\end{samepage}\par\penalty0\relax
+
+\medskip
+\begin{samepage}
+\href{https://pypi.org/project/cascabel-ner/}{\texttt{cascabel (ChAracterizing Spans for SequenCe lABELing)}}
+\begin{itemize}
+\item Open-source Python library for span profiling and fine-grained error analysis of NER and other sequence-labeling datasets and models.
+\end{itemize}
+\medskip
+\end{samepage}\par\penalty0\relax
+
+
+\begin{samepage}
+\href {https://github.com/lirondos/coalas}{\textit{COrpus of AngLicisms in the SpAnish PresS (COALAS)}}
+\begin{itemize}
+\item Corpus of Spanish newspaper text annotated with anglicisms.
+\end{itemize}
+\medskip
+\end{samepage}\par\penalty0\relax
+\begin{samepage}
+\href {https://huggingface.co/lirondos}{\textit{Hugging Face models}}
+\begin{itemize}
+\item Four models trained for the automatic identification of anglicisms in Spanish.
+\item Over 63,000 downloads.
+\end{itemize}
+\medskip
+\end{samepage}\par\penalty0\relax
+
+\begin{samepage}\href {https://lirondos.github.io/discursos-de-navidad/}{\textit{Corpus de discursos de Navidad}}
+\begin{itemize}
+\item Analysis, visualizations and a Python library for the Spanish King's Christmas speeches.
+\item Project covered by \href{https://www.eldiario.es/sociedad/comunismo-union-europea-evolucionado-navidad_1_1173680.html}{\textit{elDiario.es}}.
+\end{itemize}
+\end{samepage}\par\penalty0\relax
+\medskip
+
+\begin{samepage}\href {https://github.com/lirondos/azrael}{\textit{\scshape  Azrael: A-Z Reconocedor Automatico de EspañoL}}
+\begin{itemize}
+\item Automatic language detector in Prolog based on syllable structure. 
+\item Languages included: Spanish, French, Italian, Portuguese, Catalan, Latin and Basque.
+\item\href {https://www.boe.es/boe/dias/2010/01/01/pdfs/BOE-A-2010-31.pdf}{First prize at the Certamen Arquímedes de Introducción a la Investigación Universitaria} (2009).
+\end{itemize}
+\end{samepage}\par\penalty0\relax
+\needspace{8\baselineskip}
+\section*{Research grants and participation in R\&D projects}
+\begin{samepage}
+\years{\small{11/2026--10/2029}}\href {https://www.fundacionareces.es/fundacionareces/es/convocatorias/iii-concurso-nacional-para-la-adjudicacion-de-ayudas-a-la-investigacion-en-humanidades.html}{\textit{Automatic Detection of Neologisms in Spanish (ADoNiS)}}\\
+{\small Role: Principal Investigator (PI)}\\
+{\small Institution: Universidad Autónoma de Madrid} \\
+{\small Funding agency: Fundación Ramón Areces}
+%\begin{itemize}
+%\item Annotated corpus and baseline models for the identification of neologisms in Spanish.  
+%\end{itemize}
+\end{samepage}\par\penalty0\relax
+\medskip
+
+\begin{samepage}
+\years{\small{04/2021--06/2021}}\href {https://www.isi.edu/technology_groups/networking_and_cybersecurity/social_engineering_attacks}{\textit{Active Social Engineering Defense (ASED/PIRANHA)}}\\
+{\small Role: Research programmer (contracted staff)}\\
+{\small Institution: Information Sciences Institute (University of Southern California)} \\
+{\small Funding agency: Defense Advanced Research Projects Agency (DARPA), U.S. Department of Defense}
+\begin{itemize}
+\item Application of language technology to detect \textit{phishing} attacks.  
+\end{itemize}
+\end{samepage}\par\penalty0\relax
+\medskip
+
+\begin{samepage}
+\years{\small{06/2020--04/2021}}\href {https://www.darpa.mil/program/causal-exploration}{\textit{Causal Exploration of Complex Operational Environments}}\\
+{\small Role: Research programmer (contracted staff)}\\
+{\small Institution: Information Sciences Institute (University of Southern California)} \\
+{\small Funding agency: Defense Advanced Research Projects Agency (DARPA), U.S. Department of Defense}
+\begin{itemize}
+\item Development of language technology to extract causal relations from unstructured text. 
+\end{itemize}
+
+\end{samepage}\par\penalty0\relax
+\medskip
+\begin{samepage}
+\years{\small{06/2019--12/2019}}\href {https://projectreporter.nih.gov/project_info_description.cfm?aid=9412195&icde=38730658}{\textit{Neurobiological Markers as Predictors of Later Functional Outcome in First Episode Psychosis}}\\
+{\small Role: Data analyst (contracted staff)}\\
+{\small PI: Mei-Hua Hall}\\
+{\small Institution: McLean Hospital} \\
+{\small Funding agency: National Institutes of Health (NIH), U.S. Department of Health \& Human Services}
+\begin{itemize}
+\item Application of language technology to predict psychiatric readmission from medical records. 
+\end{itemize}
+\end{samepage}\par\penalty0\relax
+\medskip
+
+\begin{samepage}
+\years{\small{06/2017--05/2018}}\href {https://cordis.europa.eu/project/id/679528/es}{\textit{POSTDATA: Poetry Standardization and Linked Open Data}}\\
+{\small Role: Research staff (contracted researcher)}\\
+{\small PI: Elena González-Blanco}\\
+{\small Institution: Universidad Nacional de Educación a Distancia (UNED)} \\
+{\small  Funding agency: European Research Council, Starting Grant 2015 – Horizon 2020}
+\begin{itemize}
+\item Application of NLP to poetic texts and their standardization as linked open data.
+\end{itemize}
+\end{samepage}\par\penalty0\relax
+\medskip
+
+\begin{samepage}
+\years{\small{12/2014--12/2015}}\href {https://www.fundeu.es/wp-content/uploads/2016/02/Memoria-Aracne1.pdf}{\textit{Aracne:  estudio sobre la variación de la riqueza lingüística en la prensa española 1914--2014}}\\
+{\small Role: Project lead}\\
+{\small Institution: Fundación del Español Urgente (Fundéu)} \\
+{\small Funding agency: BBVA}
+\begin{itemize}
+\item R\&D project measuring the change in lexical richness in the Spanish press over the 20th century.
+\end{itemize}
+\end{samepage}\par\penalty0\relax
+\medskip
+\begin{samepage}
+\years{\small{2011--2016}}\href {http://www.cdti.es/recursos/publicaciones/archivos/17543_1611612013112214.pdf}{\textit{Plataforma de conocimiento lingüístico}}\\
+{\small Role: Linguistic analyst (contracted staff)}\\
+{\small Institution: Molino de Ideas} \\
+{\small Funding agency: Centro para el Desarrollo Tecnológico Industrial (CDTI), Ministerio de Ciencia e Innovación}
+\begin{itemize}
+\item Development of a technological platform for Spanish language services. 
+\end{itemize}
+\end{samepage}\par\penalty0\relax
+
+\needspace{8\baselineskip}
+\section*{Fellowships and scholarships}
+\begin{samepage}
+\years{\small{2022}}\href {https://buildyourfuture.withgoogle.com/scholarships/google-scholarship-recipients}{\textit{Generation Google Scholarship for Women in Computer Science}}, Google
+\begin{itemize}
+\item Awarded annually to 30 women from Europe, Africa and the Middle East.
+\end{itemize}
+\end{samepage}\par\penalty0\relax
+
+\begin{samepage}
+\years{\small{2022}}\textit{ACL Diversity \& Inclusion travel grant}, Association for Computational Linguistics
+\end{samepage}\par\penalty0\relax
+
+\begin{samepage}
+\years{\small{2021}}\href {https://www2.uned.es/bici/Curso2020-2021/210301/20-1.htm#8.-_____}{\textit{Ayuda para contratos predoctorales FPI}}, UNED
+\end{samepage}\par\penalty0\relax
+
+\begin{samepage}
+\years{\small{2017}}\href {https://fundacionlacaixa.org/es/becas-la-caixa-posgrado-america-norte-asia-pacifico}{\textit{Beca ``la Caixa'' para estudios de posgrado en EE.UU.}}, Fundación ``la Caixa'' (4\% acceptance rate)
+\end{samepage}\par\penalty0\relax
+
+\begin{samepage}
+\years{\small{2005}}\href {https://www.comunidad.madrid/servicios/educacion/becas-excelencia-universitarios}{\textit{Beca de Excelencia}}, Comunidad de Madrid 
+\end{samepage}\par\penalty0\relax
+
+\needspace{8\baselineskip}
+\section*{Teaching experience}
+% TODO: add ECTS credits or hours per course, teaching evaluations (DOCENTIA), and any TFG/TFM supervision.
+\begin{samepage}
+\years{\small{2026--2027}}\textit{Lingüística General}, Bachelor's in Hispanic Studies, UAM
+\end{samepage}\par\penalty0\relax
+
+\begin{samepage}
+\years{\small{2026--2027}}\textit{Lingüística Aplicada a la Comunicación 1}, Bachelor's in Modern Languages and Culture, UAM
+\end{samepage}\par\penalty0\relax
+
+\begin{samepage}
+\years{\small{2026--2027}}\textit{Comunicación Intercultural}, Bachelor's in International Studies, UAM
+\end{samepage}\par\penalty0\relax
+
+\begin{samepage}
+\years{\small{2025--2026}}\textit{Lingüística General}, Bachelor's in Hispanic Studies, UAM
+\end{samepage}\par\penalty0\relax
+
+\begin{samepage}
+\years{\small{2025--2026}}\textit{Comunicación Intercultural}, Bachelor's in Translation and Interpreting, UAM
+\end{samepage}\par\penalty0\relax
+
+\needspace{8\baselineskip}
+\section*{International research stays and collaborations}
+\years{\small{2023--2025}}External Research Scholar, Brandeis University (Massachusetts)\\
+\years{\small{2021}}Visiting Research Scholar, Brandeis University (Massachusetts)\\
+\years{\small{2009--2010}}Erasmus student, Université Paris 7\\
+
+\medskip
+%\hrule
+
+\needspace{8\baselineskip}
+\section*{Honors and awards}
+\begin{samepage}
+\years{\small{2026}}\href {https://bici.uned.es/wp-content/uploads/sites/429/2026/06/Beneficiarios-Doctorado.pdf}{\textit{Outstanding Doctoral Dissertation Award (Premio Extraordinario de Doctorado)}}, UNED
+\begin{itemize}
+\item Awarded to the top 10\% of doctoral graduates of the academic year.
+\end{itemize}
+\end{samepage}\par\penalty0\relax
+\medskip
+
+\begin{samepage}
+\years{\small{2025}}\href {https://iuitlm.uma.es/ceremonia-de-la-cuarta-edicion-de-los-premios-adam-kilgariff/}{\textit{Accésit a la mejor tesis doctoral en tecnologías del lenguaje}}, Instituto de Investigación de Tecnologías Lingüísticas Multilingües (IUITLM), Universidad de Málaga
+\end{samepage}\par\penalty0\relax
+\medskip
+
+\begin{samepage}
+\years{\small{2023}}\href {https://asetrad.org/noticia?id=39}{\textit{Honorary member}}, Asetrad (Asociación Española de Traductores, Correctores e Intérpretes)
+\end{samepage}\par\penalty0\relax
+\medskip
+
+\begin{samepage}
+\years{\small{2022}}\href {https://kilgarriff.co.uk/prize/2022-winner-elena-alvarez-mellado/}{\textit{Adam Kilgarriff Prize}}, Adam Kilgarriff Endowment Fund, Lexical Computing
+\begin{itemize}
+\item Awarded biennially to a linguist under 40 for contributions to corpus linguistics, computational linguistics or lexicography.
+\end{itemize}
+\end{samepage}\par\penalty0\relax
+\medskip
+
+\begin{samepage}
+\years{\small{2022}}\href {https://youtu.be/HVjkibGCz_I?t=1721}{\textit{Premio Archiletras de la Lengua de Investigación}}, Revista Archiletras
+\end{samepage}\par\penalty0\relax
+\medskip
+
+
+\begin{samepage}
+\years{\small{2021}}\href {https://humanidadesdigitaleshispanicas.es/resolucion-convocatoria-de-la-ii-edicion-de-los-premios-hdh-2021/}{\textit{Premio  HDH 2021}}, Asociación de Humanidades Digitales Hispánicas
+\begin{itemize}
+\item Awarded to \href{https://observatoriolazaro.es/}{\textit{Observatorio Lázaro}} as the best digital humanities resource.
+\end{itemize}
+\end{samepage}\par\penalty0\relax
+\medskip
+\begin{samepage}
+\years{\small{2020}}\href {http://icr.or.kr/outstanding-thesis/?ckattempt=1}{\textit{International Outstanding Corpus Thesis Award (MS level)}}, Institute for Corpus Research, Incheon National University (South Korea)
+\begin{itemize}
+\item Annual award for the best undergraduate, master's or doctoral thesis on corpus linguistics. 
+\item Three master's theses selected worldwide each year.
+\end{itemize}
+\end{samepage}\par\penalty0\relax
+
+\medskip
+\begin{samepage}
+\years{\small{2020}}\href {https://www.brandeis.edu/computer-science/computational-linguistics/graduate/masters/index.html}{\textit{Karen Spärck Jones Award for Outstanding Achievement in NLP}}, Brandeis University
+\begin{itemize}
+\item Awarded to one student per cohort of the Computational Linguistics master's program.
+%\item Equivalent to \textit{Premio Extraordinario de Máster}.
+\end{itemize}
+\end{samepage}\par\penalty0\relax
+
+\medskip
+\begin{samepage}
+\years{\small{2017}}\href {https://asociacionprensavalladolid.es/premio-miguel-delibes-2}{\textit{Premio Nacional de Periodismo Miguel Delibes}}, Asociación de Prensa de Valladolid
+\begin{itemize}
+\item Awarded annually for a journalistic piece on the Spanish language. 
+\item Past recipients include Iñaki Gabilondo, Isaías Lafuente, Pepa Fernández, Javier Marías, Juan José Millás, Álex Grijelmo, Fernando Lázaro Carreter. 
+\end{itemize}
+\end{samepage}\par\penalty0\relax
+
+\medskip
+\begin{samepage}
+\years{\small{2009}}\href {https://www.boe.es/boe/dias/2010/01/01/pdfs/BOE-A-2010-31.pdf}{\textit{VIII Certamen Universitario Arquímedes}}, Ministerio de Educación
+\begin{itemize}
+\item First prize (Humanities and Social Sciences) in this national competition introducing university students to research.
+\end{itemize}
+\end{samepage}\par\penalty0\relax
+\medskip
+%\hrule
+
+\needspace{12\baselineskip}
+\section*{Invited talks and seminars}
+\years{\small{Nov 2026}}Universitat Pompeu Fabra, IULA. {\small\emph{Un observatorio del anglicismo en la prensa española}}\\
+\years{\small{May 2026}}Universidad Autónoma de Madrid. {\small\emph{¿Qué nos enseñan los modelos de lenguaje sobre el lenguaje humano?}}\\
+\years{\small{Jun 2025}}Congreso Internacional de Lingüística General. {\small\emph{Impacto de la Inteligencia Artificial en estudios lingüísticos}}\\
+\years{\small{Apr 2025}}Universidad de Granada. {\small\href{http://www.youtube.com/watch?v=GZN0GkwODwo}{\emph{Las tecnologías del lenguaje: retos y oportunidades}}}\\
+\years{\small{Mar 2025}}Universidad Internacional de Valencia. {\small\emph{¿Qué nos enseñan los modelos de lenguaje sobre el lenguaje humano?}}\\
+\years{\small{Jul 2024}}Congreso Internacional de Historia de la Lengua Española. {\small\emph{El futuro de la historia de la lengua española}}\\
+\years{\small{Jun 2023}}Adam Kilgarriff Lecture, eLex 2023. {\small\href{https://www.youtube.com/watch?v=lnRz79b6Ozs&t=6s}{\emph{An Automatic Observatory of Anglicism Usage in the Spanish Press}}}\\
+\years{\small{Nov 2022}}Universitat de Barcelona. {\small\emph{Observatorio Lázaro}}\\
+\years{\small{Mar 2022}}Universidade da Coruña. {\small\emph{Cómo mirar el lenguaje a través de la tecnología}}\\
+\years{\small{Jan 2022}}Universitat Autònoma de Barcelona. {\small\emph{Cómo enseñé a una inteligencia artificial qué es un anglicismo}}\\
+\years{\small{Nov 2021}}Universitat de Barcelona. {\small\emph{Lázaro: observatorio del anglicismo en la prensa española}}\\
+\years{\small{Nov 2021}}Cardiff University. {\small\emph{Automatic detection of lexical borrowings in Spanish}}\\
+\years{\small{Oct 2021}}Universidad de Santiago de Compostela. {\small\emph{From counts to predictions: analyzing linguistic data}}\\
+%\years{\small{Oct 2021}}Universidad de Santiago de Compostela. {\small\emph{Life is a corpus} (Lexicography on the Road seminar)}\\
+\years{\small{Feb 2021}}UNED. {\small\emph{Detectando anglicismos en la prensa española} (NLP\&IR seminar)}\\
+\years{\small{Nov 2020}}Universität Zürich. {\small\emph{Lingüística computacional en español}}\\
+\years{\small{Jun 2018}}UNED. {\small\emph{Nacimiento, vida y muerte de una metáfora} (NLP\&IR group)}\\
+\years{\small{Jun 2018}}Digital Humanities Summer School, UNED. {\small\emph{Aplicaciones del PLN en humanidades}}\\
+\years{\small{Mar 2018}}Universidad de Alicante. {\small\emph{Radiografía lingüística de la prensa}}\\
+\years{\small{Mar 2017}}Universidad de Extremadura. {\small\emph{La lematización de textos}}\\
+\years{\small{Nov 2016}}Universidad de Alicante. {\small\emph{Lingu ¿qué? Compu ¿cómo?}}\\
+\years{\small{Mar 2015}}Universitat Rovira i Virgili. {\small\emph{Vivir (de) la lengua}}\\
+\years{\small{Mar 2014}}Universidad de Zaragoza. {\small\emph{Cacharreando con la lengua. Recursos informáticos para filología}}\\
+\years{\small{Dec 2013}}Universidad de Zaragoza. {\small\href{https://www.youtube.com/watch?v=v994qTtZvrk}{\emph{Todo lo que un filólogo no sabe que sabe hacer}} (grupo Psylex)}\\
+\years{\small{Dec 2012}}Universidad de Alcalá. {\small\emph{Nuevas tecnologías aplicadas a la enseñanza de español}}
+
+\needspace{8\baselineskip}
+\section*{Academic service}
+ 
+\subsection*{Organization}
+ -- \href {https://adobo-task.github.io/}{\textit{ADoBo}} shared task (Automatic Detection of Borrowings), IberLEF 2021 and 2025.
+
+ \subsection*{Scientific committee}
+ -- \href {https://code-switching.github.io/2021}{\textit{Computational Approaches to Linguistic Code-Switching}} (CALCS 2021, 2023).\\
+ -- \href {https://maricorners.es}{\textit{MariCorners}}, interdisciplinary LGTBIA+ conference (2018--2021).
+ 
+\subsection*{Reviewing}
+ -- Conferences: LREC 2020, EMNLP 2021, ACL Rolling Review (2022, 2025), IberLEF 2026, ACL Student Research Workshop 2026.\\
+ -- Journals: \textit{Language Resources and Evaluation} (2023).
+
+\needspace{8\baselineskip}
+\section*{Other skills}
+\textbf{Programming}: Python (\texttt{spaCy}, \texttt{NLTK}, \texttt{scikit-learn}, \texttt{Transformers}). Familiar with: Prolog, Java.\\
+\textbf{Languages}: Spanish (native), English (C2; TOEFL iBT: 112; Cambridge CPE: A), French (basic).
+\needspace{8\baselineskip}
+\section*{Science communication and outreach}
+\subsection*{Media collaboration}
+\begin{samepage}
+\years{\small{2018--}}\href {https://www.archiletras.com/}{\textit{Revista Archiletras}} -- Columnist and advisory board member
+\begin{itemize}
+\item A magazine on linguistics aimed at general readers, edited by Arsenio Escolar.
+\item Ten columns and six interviews, including with \href{https://www.archiletras.com/actualidad/noam-chomsky-el-objetivo-en-ciencia-es-descubrir-la-teoria-mas-simple-para-el-dominio-en-cuestion/}{Noam Chomsky}, \href{https://www.archiletras.com/actualidad/la-gramatica-es-un-gigantesco-rompecabezas-formado-por-un-numero-relativamente-pequeno-de-piezas/}{Ignacio Bosque}, Juan Carlos Moreno Cabrera, Felisa Verdejo and Olimpia Andrés.
+\end{itemize}
+\end{samepage}\par\penalty0\relax
+
+\medskip
+\begin{samepage}
+\years{\small{2017--}}\href {https://www.eldiario.es/autores/elena_alvarez_mellado/}{\textit{elDiario.es}} -- Columnist
+\begin{itemize}
+\item More than 70 columns on language and linguistics since January 2017.
+\end{itemize}
+\end{samepage}\par\penalty0\relax
+
+\medskip
+
+\begin{samepage}
+\years{\small{2012--2015}}\href {https://es.ivoox.com/es/podcast-molino-vela_sq_f146565_1.html}{\textit{La noche en vela, Radio Nacional de España}} -- Contributor
+\end{samepage}\par\penalty0\relax
+
+\medskip
+
+\subsection*{Organization of outreach activities}
+\noindent
+\years{\small{2026--}}\href{https://www.uam.es/fyl/facultad/departamentos/filologia-espanola/evento-jornada-informativa-de-la-olimpiada-de-linguistica}{\textit{Olimpiada Lingüística de la Comunidad de Madrid}} (Madrid linguistics olympiad) -- Organizer\\
+\years{\small{2026--}}\textit{Olimpiada Lingüística Española} (Spanish Linguistics Olympiad) -- Organizing committee\\
+\years{\small{2016--2018}}\href{https://www.medialab-matadero.es/actividades/lingwars-grupo-de-aprendizaje-de-pln-o-gaplen}{\textit{Lingwars}}, community of computational-linguistics enthusiasts -- Organizing committee\\
+\years{\small{2013--2015}}\textit{Lenguando}, conferences for language professionals -- Organizing committee
+
+\medskip
+\subsection*{Science-communication and industry talks}
+\noindent
+\years{\small{Nov 2026}}International Federation of Translators Annual Meeting, Madrid. {\small{\emph{LLMs from a linguistic perspective}}}\\
+\years{\small{Feb 2025}}Real Academia de Ciencias, Madrid. {\small\href{https://youtu.be/3T192zyOPiM?t=804}{\emph{Los LLMs vistos desde la Lingüística}}}\\
+\years{\small{May 2023}}Congreso de Asetrad, Las Palmas de Gran Canaria. {\small\emph{Coloquio Lingüístico}}\\
+\years{\small{Apr 2023}}Jornadas Impulsa, Universidad de Nebrija. {\small\emph{¿Para qué sirve un lingüista?}}\\
+\years{\small{Oct 2021}}Trabalengua, Logroño. {\small\href{https://youtu.be/TRmkkb7r4b4?t=4003}{\emph{Cosas que aprendí mirando 200.000 anglicismos}}}\\
+\years{\small{Oct 2021}}III Jornadas de Divulgación Lingüística, URJC. {\small\emph{La revolución será descriptivista (o no será)}}\\
+\years{\small{Apr 2021}}LingComm 2021 (online). {\small\emph{Why we lingcomm} (closing plenary)}\\
+\years{\small{Dec 2015}}Fundación Sierra Pambley, León. {\small\emph{La lengua a disección}}\\
+\years{\small{Oct 2015}}3CICTE, Madrid. {\small\href{https://vimeo.com/133725952}{\emph{Desayuno con Molino de Ideas}}}\\
+\years{\small{Nov 2011}}XI Semana de la Ciencia de la Comunidad de Madrid. {\small\emph{Lenguas y Tecnología}}
+
+\medskip
+\subsection*{Selected media appearances}
+\noindent
+\years{\small{2025}}\href{https://cadenaser.com/audio/1744371284779/}{Interview on Cadena SER}.\\
+\years{\small{2023}}\href{https://www.larazon.es/podcast/noosfera-podcast-ciencia-razon-ordenadores-tienen-pajolera-idea-lenguaje-humano_20230428644bbcfc2a35640001e8d820.html}{Interview on Noosfera} (La Razón podcast).\\
+\years{\small{2021}}\href{https://www.rtve.es/play/audios/un-idioma-sin-fronteras/idioma-sin-fronteras-observatorio-lazaro-elena-alvarez-mellado-27-11-21/6228080/}{Interview on \emph{Un idioma sin fronteras} (RNE)}.\\
+\years{\small{2020}}\href{https://elpais.com/cultura/2020-10-20/20-anglicismos-nuevos-cada-dia.html}{\textit{20 anglicismos cada día}}. Article by Álex Grijelmo in \emph{El País} on Observatorio Lázaro.\\
+Further interviews on COPE, Onda Cero, Cadena SER and Radio Nacional de España, in \emph{Yorokobu} and for Fundéu (2016--2021).
+
+\medskip
+\subsection*{Selected science-communication articles}
+\noindent
+\years{\small{2026}}\href{https://www.eldiario.es/opinion/zona-critica/correcto_129_12924795.html}{Lo correcto}, \textit{elDiario.es}\\
+\years{\small{2025}}\href{https://www.eldiario.es/opinion/zona-critica/estudiar-sintaxis_129_12012965.html}{¿Para qué estudiar sintaxis?}, \textit{elDiario.es}\\
+\years{\small{2024}}\href{https://www.eldiario.es/opinion/zona-critica/biblioteca-llamas-sabios-no-han-llegado_129_11871981.html}{La biblioteca está en llamas y los sabios no han llegado}, \textit{elDiario.es}\\
+\years{\small{2023}}\href{https://www.eldiario.es/tecnologia/pulpos-loros-sistemas-conversacionales_1_10421262.html}{Pulpos, loros y sistemas conversacionales}, \textit{elDiario.es}\\
+\years{\small{2022}}\href{https://www.archiletras.com/actualidad/la-gramatica-es-un-gigantesco-rompecabezas-formado-por-un-numero-relativamente-pequeno-de-piezas/}{Entrevista a Ignacio Bosque}, \textit{Archiletras}\\
+\years{\small{2021}}\href{https://www.eldiario.es/opinion/zona-critica/lenguaje-inclusivo-claves-linguisticas_129_8021559.html}{Lenguaje inclusivo: algunas claves lingüísticas}, \textit{elDiario.es}\\
+\years{\small{2021}}\href{https://www.eldiario.es/opinion/zona-critica/sirven-lenguas_129_7283273.html}{¿Para qué sirven las lenguas?}, \textit{elDiario.es}\\
+\years{\small{2020}}\href{https://www.eldiario.es/opinion/zona-critica/covid-covid_129_6118987.html}{¿El covid o la covid?}, \textit{elDiario.es}. Used as a reading-comprehension text in the 2021 Catalan university entrance exam (PAU).\\
+\years{\small{2019}}\href{https://www.archiletras.com/firma/grammar-nazi-se-sale/}{De ser un grammar nazi también se sale}, \textit{Archiletras}\\
+\years{\small{2017}}\href{https://www.eldiario.es/opinion/zona-critica/nadie-hablara-eliminen-diccionario_129_2982985.html}{Nadie hablará de nosotras cuando nos eliminen del diccionario}, \textit{elDiario.es}\\
+\years{\small{2017}}\href{https://www.eldiario.es/zonacritica/Metaforas-peligrosas-cancer-lucha_6_700339986.html}{Metáforas peligrosas: el cáncer como lucha}, \textit{elDiario.es}. Premio Nacional de Periodismo Miguel Delibes.\\
+\years{\small{2017}}\href{https://www.eldiario.es/opinion/zona-critica/solo-tilde-nostalgia_129_3640948.html}{``Solo'' y la tilde de la nostalgia}, \textit{elDiario.es}
+
+\medskip
+%\vspace{1cm}
+\vfill{}
+%\hrulefill
+
+
+\end{document}
