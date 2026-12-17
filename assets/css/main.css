@@ -69,6 +69,9 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--accent); outlin
   display: flex; align-items: center; justify-content: center; width: 36px; height: 36px; padding: 0;
   border-radius: 50%; border: 1px solid var(--border); background: transparent; color: var(--text); cursor: pointer;
 }
+.menu-toggle { display: none; align-items: center; justify-content: center; width: 40px; height: 40px; padding: 0; border: 0; background: none; color: var(--strong); cursor: pointer; }
+.menu-toggle .close, .menu-open .menu-toggle .bars { display: none; }
+.menu-open .menu-toggle .close { display: block; }
 .theme-toggle .sun { display: none; }
 [data-theme="dark"] .theme-toggle .sun { display: block; }
 [data-theme="dark"] .theme-toggle .moon { display: none; }
@@ -179,4 +182,27 @@ a.card:hover { border-color: var(--card-hover); text-decoration: none; }
   .m { flex-basis: 64px; }
   html { scroll-padding-top: 16px; }
   .site-header { position: static; }
+
+  /* Burger menu. Without JavaScript the full menu stays visible. */
+  .js { scroll-padding-top: 76px; }
+  .js .site-header { position: sticky; }
+  .js .header-inner { flex-wrap: nowrap; gap: 10px; padding-top: 10px; padding-bottom: 10px; }
+  .js .brand { font-size: 17px; }
+  .js .header-right { flex-wrap: nowrap; gap: 4px; }
+  .js .controls { gap: 6px; }
+  .js .lang { font-size: 12px; }
+  .js .lang a { padding: 5px 7px; }
+  .js .menu-toggle { display: flex; order: 3; margin-right: -10px; }
+  .js .main-nav { display: none; }
+  .js .menu-open .main-nav {
+    display: flex; flex-direction: column; flex-wrap: nowrap; gap: 0;
+    position: absolute; top: 100%; left: 0; right: 0;
+    max-height: calc(100vh - 64px); overflow-y: auto;
+    padding: 6px 20px 12px; font-size: 16px;
+    background: var(--bg); border-bottom: 1px solid var(--border);
+    box-shadow: 0 12px 24px rgba(0, 0, 0, .08);
+  }
+  .js .main-nav a { padding: 10px 0; border-bottom: 1px solid var(--border); }
+  .js .main-nav a:last-child { border-bottom: 0; }
+  .js .main-nav a.active { color: var(--accent); font-weight: 600; }
 }

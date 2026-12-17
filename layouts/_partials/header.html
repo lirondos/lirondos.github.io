@@ -12,7 +12,11 @@
   <div class="header-inner">
     <a class="brand" href="{{ $home }}">{{ site.Params.name }}</a>
     <div class="header-right">
-      <nav class="main-nav" aria-label="Main">
+      <button type="button" class="menu-toggle" aria-expanded="false" aria-controls="main-nav" aria-label="{{ T "menu" }}">
+        <svg class="bars" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+        <svg class="close" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg>
+      </button>
+      <nav class="main-nav" id="main-nav" aria-label="{{ T "menu" }}">
         {{- range $nav }}
         <a href="{{ if not $.IsHome }}{{ $home }}{{ end }}#{{ .id }}" data-section="{{ .id }}">{{ T .key }}</a>
         {{- end }}

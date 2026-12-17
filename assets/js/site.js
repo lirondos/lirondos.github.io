@@ -17,6 +17,23 @@
     label();
   });
 
+  // Burger menu (phones only, see main.css).
+  var header = document.querySelector('.site-header');
+  var burger = document.querySelector('.menu-toggle');
+  if (header && burger) {
+    var setMenu = function (open) {
+      header.classList.toggle('menu-open', open);
+      burger.setAttribute('aria-expanded', String(open));
+    };
+    burger.addEventListener('click', function () { setMenu(!header.classList.contains('menu-open')); });
+    document.addEventListener('click', function (e) {
+      if (!header.contains(e.target) || e.target.closest('.main-nav a')) setMenu(false);
+    });
+    document.addEventListener('keydown', function (e) {
+      if (e.key === 'Escape' && header.classList.contains('menu-open')) { setMenu(false); burger.focus(); }
+    });
+  }
+
   // BibTeX: show/hide and copy.
   document.querySelectorAll('.bib-toggle').forEach(function (b) {
     b.addEventListener('click', function () {

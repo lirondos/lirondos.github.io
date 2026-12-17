@@ -70,6 +70,7 @@
         <li class="row"><span class="m">{{ .years }}</span><span class="body"><span style="color:var(--strong)">{{ partial "t.html" (dict "d" . "k" "role") }}</span> <span class="muted">· {{ partial "t.html" (dict "d" . "k" "org") }}</span></span></li>
         {{- end }}
       </ul>
+      <p class="more"><a href="{{ site.Params.cv }}">{{ T "full_cv" }}</a></p>
     </section>
 
     <section id="awards">
