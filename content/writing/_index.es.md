@@ -2,7 +2,7 @@
 title: "Divulgación"
 ---
 
-Dedico parte de mi tiempo a la divulgación, con el objetivo de acercar la lingüística al público general. Colaboro habitualmente con el periódico [elDiario.es](https://www.eldiario.es/autores/elena_alvarez_mellado/) y con la revista divulgativa [Archiletras](https://www.archiletras.com/). En 2016 publiqué el libro de divulgación [*Anatomía de la lengua*](https://books.google.com/books?id=FzbeDgAAQBAJ) (Larousse). Entre 2012 y 2015 fui colaboradora de Radio Nacional de España con una sección semanal sobre lengua en el programa *La noche en vela*. Como tantos, escribí durante un tiempo un [blog](http://grammarpunki.com/), que hoy anda en horas bajas.
+Dedico parte de mi tiempo a la divulgación, con el objetivo de acercar la lingüística al público general. Escribo sobre lengua en el periódico [elDiario.es](https://www.eldiario.es/autores/elena_alvarez_mellado/) y en la revista divulgativa [Archiletras](https://www.archiletras.com/). En 2016 publiqué el libro de divulgación [*Anatomía de la lengua*](https://books.google.com/books?id=FzbeDgAAQBAJ) (Larousse). Entre 2012 y 2015 fui colaboradora de Radio Nacional de España con una sección semanal sobre lengua en el programa *La noche en vela*. Como tantos, escribí durante un tiempo un [blog](http://grammarpunki.com/), que hoy anda en horas bajas.
 
 ## Columnas en elDiario.es
 
