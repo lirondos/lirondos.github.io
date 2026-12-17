@@ -36,7 +36,7 @@ enableRobotsTXT = true
   [[params.social]]
     icon = "bluesky"
     label = "Bluesky"
-    url = ""
+    url = "https://bsky.app/profile/lirondos.bsky.social"
 
 [languages]
   [languages.en]
