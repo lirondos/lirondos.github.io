@@ -76,7 +76,7 @@
       <h2 class="s">{{ T "awards" }}</h2>
       <ul class="list compact-list">
         {{- range hugo.Data.awards }}
-        <li class="row"><span class="m">{{ .year }}</span><span class="body">{{ with .url }}<a href="{{ . }}">{{ end }}{{ partial "t.html" (dict "d" . "k" "title") }}{{ if .url }}</a>{{ end }} <span class="muted">· {{ .org }}</span></span></li>
+        <li class="row"><span class="m">{{ .year }}</span><span class="body">{{ with .url }}<a href="{{ . }}">{{ end }}{{ partial "t.html" (dict "d" . "k" "title") }}{{ if .url }}</a>{{ end }} {{ with .org }}<span class="muted">· {{ . }}</span>{{ end }}</span></li>
         {{- end }}
       </ul>
     </section>
