@@ -5,6 +5,16 @@
   date: '2026-11-01'
   title: "Un observatorio del anglicismo en la prensa española"
   event: "IULA, Universitat Pompeu Fabra"
+- id: porfin
+  date: '2026-08-18'
+  home: true
+  title: "Radio interview at Por fin"
+  title_es: "Entrevista en Por fin"
+  event: "Onda Cero"
+  location: "Madrid"
+  links:
+  - label: audio
+    url: "https://www.ondacero.es/podcast/programas/por-fin/entrevistas/pesca-deslenguados-arrastra-linguista-elena-alvarez-hablar-anglicismos_202608186a84782220648f000727c58c.html"
 - id: invited-2026-05
   date: '2026-05-01'
   title: "¿Qué nos enseñan los modelos de lenguaje sobre el lenguaje humano?"
@@ -49,7 +59,6 @@
   event: "Congreso Internacional de Historia de la Lengua Española"
 - id: fondosue
   date: '2024-05-16'
-  home: true
   title: "Digitalización e inteligencia artificial"
   event: "elDiario.es conference"
   event_es: "Jornada de elDiario.es"
