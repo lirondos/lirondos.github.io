@@ -16,7 +16,7 @@ Formo parte del consejo editorial de la revista de divulgación lingüística Ar
 
 ## Olimpiadas lingüísticas
 
-Desde 2026 soy organizadora de la [Olimpiada Lingüística de la Comunidad de Madrid](https://www.uam.es/fyl/facultad/departamentos/filologia-espanola/evento-jornada-informativa-de-la-olimpiada-de-linguistica) y formo parte del comité organizador de la Olimpiada Lingüística Española.
+Desde 2026 soy organizadora de la [Olimpiada Lingüística de la Comunidad de Madrid](https://www.uam.es/fyl/facultad/departamentos/filologia-espanola/evento-olimpiada-linguistica) y formo parte del comité organizador de la Olimpiada Lingüística Española.
 
 ## Todas las columnas y artículos
 

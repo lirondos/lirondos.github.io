@@ -6,4 +6,4 @@ title: "Elena Álvarez Mellado"
 
 Before joining the [Department of Linguistics](https://www.uam.es/fyl/facultad/departamentos/linguistica-general-lenguas-modernas-logica-y-filosofia-de-la-ciencia-teoria-de-la-literatura) at UAM, I did my PhD in the [Natural Language Processing group](https://sites.google.com/view/nlp-uned/home) at UNED. And before that I worked for a decade as a computational linguist in industry and research.
 
-I also write about language for the Spanish newspaper [elDiario.es](https://www.eldiario.es/autores/elena_alvarez_mellado/), sit on the editorial board of the magazine [Archiletras](https://www.archiletras.com/), and help organize the Madrid Linguistics Olympiad.
+I also write about language for the Spanish newspaper [elDiario.es](https://www.eldiario.es/autores/elena_alvarez_mellado/), sit on the editorial board of the magazine [Archiletras](https://www.archiletras.com/), and help organize the [Madrid Linguistics Olympiad](https://www.uam.es/fyl/facultad/departamentos/filologia-espanola/evento-olimpiada-linguistica).

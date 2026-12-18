@@ -16,7 +16,7 @@ I serve on the editorial board of the linguistics magazine Archiletras, where I 
 
 ## Linguistics olympiads
 
-Since 2026, I have been an organizer of the Madrid linguistics olympiad ([Olimpiada Lingüística de la Comunidad de Madrid](https://www.uam.es/fyl/facultad/departamentos/filologia-espanola/evento-jornada-informativa-de-la-olimpiada-de-linguistica)) and a member of the organizing committee of the Spanish Linguistics Olympiad (Olimpiada Lingüística Española).
+Since 2026, I have been an organizer of the Madrid linguistics olympiad ([Olimpiada Lingüística de la Comunidad de Madrid](https://www.uam.es/fyl/facultad/departamentos/filologia-espanola/evento-olimpiada-linguistica)) and a member of the organizing committee of the Spanish Linguistics Olympiad (Olimpiada Lingüística Española).
 
 ## All columns and articles
 
